@@ -462,7 +462,7 @@ $('up').onchange=e=>{
 
 /* ---------- Netzwerk (Supabase Realtime, ohne Server: lokal per BroadcastChannel) ---------- */
 const NETCFG={url:'https://pjflrnpjqapbtvmjktsn.supabase.co',key:'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6InBqZmxybnBqcWFwYnR2bWprdHNuIiwicm9sZSI6ImFub24iLCJpYXQiOjE3OTYzODg2MTgsImV4cCI6MjExMTk2NDYxOH0.tPefFWWpAvHgFcpuVF60_b8MC4eX4e4twq3OksL8ZWk'};if(/tblocal/.test(location.search)||/claudeusercontent|claude\.ai/.test(location.hostname))NETCFG.url='';
-let UID='';try{UID=localStorage.getItem('tb-uid')||''}catch(e){}if(!UID){UID=Math.random().toString(36).slice(2,10);try{localStorage.setItem('tb-uid',UID)}catch(e){}}
+let UID='';try{UID=localStorage.getItem('tb-uid')||''}catch(e){}if(!UID){UID=Math.random().toString(36).slice(2,10);try{localStorage.setItem('tb-uid',UID)}catch(e){}}{const q=/tbuid=(\w+)/.exec(location.search);if(q)UID=q[1]}
 function chan(topic,onMsg){
   if(!NETCFG.url){let bc;try{bc=new BroadcastChannel('tb-'+topic)}catch(e){return{send(){},close(){}}}bc.onmessage=e=>onMsg(e.data);return{send:m=>{try{bc.postMessage(m)}catch(e){}},close:()=>bc.close()}}
   const t='realtime:tb-'+topic;let ws,ref=0,ok=false,q=[],hb,closed=false,fails=0;
