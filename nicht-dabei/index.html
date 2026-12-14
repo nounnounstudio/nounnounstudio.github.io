@@ -307,7 +307,7 @@ header.top .wrap{display:flex;align-items:center;gap:12px;padding-top:10px;paddi
 .lrow a{font-weight:700;color:var(--red);flex:none;padding:8px 5px;font-size:14px}
 .lrow .x{border:0;background:none;font-size:24px;width:44px;height:44px;flex:none;color:var(--mute)}
 </style>
-<section class="lhead"><div class="wrap"><h1>Meine Einkaufsliste</h1><p>Alles, was dir noch fehlt, nach Produkt sortiert.</p></div></section>
+<section class="lhead"><div class="wrap"><h1>Meine Einkaufsliste</h1><p>Alles, was dir noch fehlt, nach Produkt sortiert.</p><button class="btn dark" id="lshare" type="button" style="margin-top:12px"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="M8.6 13.5l6.8 4M15.4 6.5l-6.8 4"/></svg>Liste teilen</button></div></section>
 <div class="wrap"><div class="lsum" id="lsum"></div><div id="litems"></div><p class="empty" id="lempty">Noch leer. Tippe bei einem Teil auf „Auf meine Liste“.</p></div>
 </main>
 
@@ -1010,7 +1010,7 @@ if(v==='alle')renderAll();
 document.querySelectorAll('.view').forEach(e=>e.classList.toggle('hidden',e.id!=='view-'+v));
 document.querySelectorAll('nav.bar a').forEach(a=>{if(a.dataset.v===v||((v==='produkt'||v==='alle')&&a.dataset.v==='start'))a.setAttribute('aria-current','page');else a.removeAttribute('aria-current')});document.querySelectorAll('nav.dnav a').forEach(a=>{if(a.dataset.v===v||(v==='produkt'&&a.dataset.v==='alle'))a.setAttribute('aria-current','page');else a.removeAttribute('aria-current')});
 if(v==='liste')renderList();
-if(v==='melden'){$('#mok').classList.add('hidden');$('#mform').classList.remove('hidden');if(pre.prod){$('#mprod').value=pre.prod}if(pre.link){$('#mlink').value=pre.link;checkLink('mlink')}pre={}}
+if(v==='melden'){$('#mok').classList.add('hidden');$('#mform').classList.remove('hidden');if(pre.prod){$('#mprod').value=pre.prod}if(pre.note){$('#mnote').value=pre.note}if(pre.link){$('#mlink').value=pre.link;checkLink('mlink')}pre={}}
 $('#sugg').classList.add('hidden');
 window.scrollTo(0,0);
 if(v==='produkt'&&focusI!==null){const el=$('#it-'+focusI);focusI=null;if(el){const d=el.querySelector('.cmp');if(d)d.open=true;setTimeout(()=>{el.scrollIntoView({block:'center'});el.classList.add('flash');setTimeout(()=>el.classList.remove('flash'),1600)},60)}}
@@ -1060,9 +1060,13 @@ $('#mform').addEventListener('submit',e=>{e.preventDefault();
 for(const id of ['mlink','mpart']){const v=$('#'+id).value.trim();if(v&&!shopOf(v)){checkLink(id);$('#'+id).focus();return}}
 const rows=[['Produkt',$('#mprod').value],['Link',$('#mlink').value],['Fehlt',$('#mitem').value],['Link zum Teil',$('#mpart').value],['Wichtig',$('#mtier').value]].filter(x=>x[1].trim());
 $('#msum').innerHTML=rows.map(x=>`<li><b>${x[0]}:</b> ${esc(x[1])}</li>`).join('');
-location.href='mailto:nounnounstudio@gmail.com?subject='+encodeURIComponent('Nicht dabei: '+$('#mprod').value)+'&body='+encodeURIComponent(rows.map(x=>x[0]+': '+x[1]).join('\n')+'\n\nHinweis: '+$('#mnote').value);
+(window.NDopen||(u=>location.href=u))('mailto:nounnounstudio@gmail.com?subject='+encodeURIComponent('Nicht dabei: '+$('#mprod').value)+'&body='+encodeURIComponent(rows.map(x=>x[0]+': '+x[1]).join('\n')+'\n\nHinweis: '+$('#mnote').value));
 $('#mform').classList.add('hidden');$('#mok').classList.remove('hidden');$('#mform').reset();['mlinkhint','mparthint'].forEach(i=>$('#'+i).textContent='')});
 $('#magain').addEventListener('click',()=>{$('#mok').classList.add('hidden');$('#mform').classList.remove('hidden')});
+$('#lshare').addEventListener('click',async()=>{const open=list.filter(l=>!l.done);if(!open.length){toast('Deine Liste ist noch leer');return}
+const groups=[...new Set(open.map(l=>l.prod))];const txt='Das fehlt noch (Nicht dabei):\n'+groups.map(g=>'\n'+g+':\n'+open.filter(l=>l.prod===g).map(l=>'• '+l.name+(l.price?' (ca. '+eur(l.price)+')':'')).join('\n')).join('\n');
+try{if(window.NDshare){await window.NDshare(txt);return}if(navigator.share){await navigator.share({title:'Meine Einkaufsliste',text:txt});return}await navigator.clipboard.writeText(txt);toast('Liste kopiert')}catch(e){}});
+window.ND={P,report:d=>{pre=d||{};location.hash='melden'},toast:t=>toast(t)};
 }
 </script>
 </body>
