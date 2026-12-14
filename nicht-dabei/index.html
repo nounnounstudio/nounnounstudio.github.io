@@ -1,0 +1,1069 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Nicht dabei: Was nicht in der Schachtel ist</title>
+<meta name="description" content="Nicht dabei zeigt dir, was nicht im Lieferumfang ist: Akku, Netzteil, Speicherkarte, Batterien und mehr. Für über 140 Produkte, mit Passt-Check und Einkaufsliste.">
+<link rel="manifest" href="manifest.json"><link rel="icon" href="icon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="icon-180.png"><meta name="theme-color" content="#1d1813">
+<meta property="og:title" content="Nicht dabei: Was nicht in der Schachtel ist"><meta property="og:description" content="Sieh sofort, was beim Kauf fehlt, damit es am ersten Tag läuft."><meta property="og:type" content="website">
+
+<style>@font-face{font-family:Archivo;font-weight:500;font-display:swap;src:url(fonts/archivo-latin-500-normal.woff2) format('woff2')}@font-face{font-family:Archivo;font-weight:700;font-display:swap;src:url(fonts/archivo-latin-700-normal.woff2) format('woff2')}@font-face{font-family:Archivo;font-weight:800;font-display:swap;src:url(fonts/archivo-latin-800-normal.woff2) format('woff2')}@font-face{font-family:Archivo;font-weight:900;font-display:swap;src:url(fonts/archivo-latin-900-normal.woff2) format('woff2')}@font-face{font-family:Inter;font-weight:400;font-display:swap;src:url(fonts/inter-latin-400-normal.woff2) format('woff2')}@font-face{font-family:Inter;font-weight:500;font-display:swap;src:url(fonts/inter-latin-500-normal.woff2) format('woff2')}@font-face{font-family:Inter;font-weight:600;font-display:swap;src:url(fonts/inter-latin-600-normal.woff2) format('woff2')}@font-face{font-family:Inter;font-weight:700;font-display:swap;src:url(fonts/inter-latin-700-normal.woff2) format('woff2')}</style>
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#f3e9d8,#15110d);--kraft:light-dark(#cf9f5f,#8d6538);--kraft2:light-dark(#e3c08e,#c99a5b);--card:light-dark(#fffaf2,#221b14);--ink:light-dark(#1d1813,#f3e8d6);--mute:light-dark(#6e5f4c,#b8a58a);--red:#d9291c;--line:light-dark(#e6d6bd,#3b3025);--tape:light-dark(#efcf86,#b8944b);--dark:#1d1813;--cream:#f6ecdb}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip;padding-bottom:88px}
+h1,h2,h3{font-family:Archivo,Inter,sans-serif;line-height:1.05;margin:0;letter-spacing:-.015em}
+button,input,textarea,select{font:inherit;color:inherit}button{cursor:pointer}
+:focus-visible{outline:3px solid var(--red);outline-offset:2px}
+.wrap{max-width:980px;margin:0 auto;padding:0 16px}.hidden{display:none!important}
+.btn{border:0;border-radius:12px;padding:11px 16px;min-height:44px;font-weight:700;display:inline-flex;align-items:center;justify-content:center;gap:8px;text-decoration:none}
+.btn.red{background:var(--red);color:#fff}.btn.dark{background:var(--dark);color:var(--cream)}.btn.ghost{background:var(--card);border:2px solid var(--line);color:var(--ink)}
+.ico{width:22px;height:22px;flex:none}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+header.top{background:var(--dark);color:var(--cream);position:sticky;top:0;z-index:20}
+header.top .wrap{display:flex;align-items:center;gap:12px;padding-top:10px;padding-bottom:10px}
+.logo{font:900 22px/1 Archivo,sans-serif;display:flex;align-items:center;gap:7px;background:none;border:0;padding:6px 0;color:var(--cream)}
+.logo span{background:var(--red);color:#fff;padding:3px 8px;border-radius:4px;transform:rotate(-3deg);display:inline-block}
+.tsearch{margin-left:auto;display:flex;gap:6px;flex:0 1 300px}
+.tsearch input{width:100%;border:0;border-radius:10px;padding:9px 12px;font-size:16px;background:#2e261e;color:var(--cream)}
+.proto{font-size:12px;background:var(--tape);color:var(--dark);padding:3px 8px;border-radius:99px;font-weight:700;white-space:nowrap}
+@media(max-width:640px){.tsearch{display:none}.proto{margin-left:auto}}
+</style>
+<header class="top"><div class="wrap">
+<button class="logo" id="home" aria-label="Zur Startseite">Nicht <span>dabei</span></button>
+<form class="tsearch" id="tform" role="search"><input id="tq" type="search" placeholder="Produkt suchen" aria-label="Produkt suchen"></form>
+<nav class="dnav" aria-label="Hauptmenü"><a href="#start" data-v="start">Prüfen</a><a href="#alle" data-v="alle">Alle Produkte</a><a href="#liste" data-v="liste">Liste <sup class="lc">0</sup></a><a href="#melden" data-v="melden">Melden</a></nav>
+<span class="proto">Beta</span>
+</div></header>
+
+<main id="view-start" class="view">
+<style>
+.hero{background:#1d1813;color:#f6ecdb;position:relative;overflow:hidden}
+.hero::after{content:"";display:block;height:14px;background:repeating-linear-gradient(-45deg,#d9291c 0 16px,#f6ecdb 16px 32px)}
+.hero::before{content:"";position:absolute;inset:0;background:radial-gradient(60% 70% at 78% 45%,#5a3c1c88,transparent 70%);pointer-events:none}
+.hero .wrap{position:relative;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:28px;align-items:center;padding-top:34px;padding-bottom:38px}
+.hero h1{font-size:clamp(36px,7.2vw,56px);font-weight:900;color:#f6ecdb}
+.kicker{display:inline-flex;align-items:center;gap:8px;font-weight:700;font-size:14px;color:#efcf86;margin-bottom:12px}
+.kicker i{width:9px;height:9px;border-radius:50%;background:#d9291c;box-shadow:0 0 0 4px #d9291c44}
+.hero p{margin:14px 0 20px;max-width:42ch;font-size:17px;color:#e6d8c2}
+.search{display:flex;gap:8px;background:#fffaf2;border-radius:16px;padding:6px;box-shadow:0 6px 0 #d9291c;position:relative}
+.search input{flex:1;border:0;background:none;padding:10px;font-size:16px;color:var(--dark)}
+.search input:focus{outline:none}
+.sugg{position:absolute;left:0;right:0;top:calc(100% + 10px);background:#fffaf2;color:var(--dark);border-radius:14px;box-shadow:0 10px 30px #0003;z-index:5;overflow:hidden}
+.sugg button{display:flex;width:100%;text-align:left;border:0;background:none;padding:12px 14px;gap:10px;align-items:center;border-top:1px solid #eadbc3;min-height:48px}
+.sugg button small{margin-left:auto;color:#8a6a40;font-weight:600}
+.quick{display:flex;gap:8px;flex-wrap:wrap;margin-top:18px}
+.hero .quick .btn{background:transparent;border:2px solid #f6ecdb44;color:#f6ecdb}
+.hero .quick .btn:hover{border-color:#f6ecdb}
+.hero .art svg{width:100%;height:auto;display:block;max-width:480px;margin-left:auto;overflow:visible;filter:drop-shadow(0 24px 30px #0008)}
+.slot{animation:march 1.2s linear infinite}@keyframes march{to{stroke-dashoffset:-22}}
+.tag{transform-box:fill-box;transform-origin:50% 0;animation:sway 3.4s ease-in-out infinite}.t2{animation-delay:-1.1s}.t3{animation-delay:-2.2s}
+@keyframes sway{0%,100%{transform:rotate(-5deg)}50%{transform:rotate(5deg)}}
+
+@media(max-width:760px){.hero .wrap{grid-template-columns:1fr;padding-top:24px}.hero .art svg{max-width:420px;margin:6px auto 0}}
+.stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-top:18px}
+.stat{background:var(--card);border-radius:14px;padding:14px;border:2px solid var(--line)}
+.stat b{display:block;font:900 clamp(24px,5vw,34px)/1 Archivo,sans-serif}
+.stat span{font-size:14px;color:var(--mute)}
+.sec{padding:26px 0 4px}
+.sec h2{font-size:clamp(22px,4.5vw,28px);margin-bottom:4px}
+.sec>p{margin:0 0 14px;color:var(--mute)}
+.traps{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,150px),1fr));gap:10px}
+.trap{text-align:left;background:var(--card);border:2px solid var(--line);border-radius:14px;padding:12px;display:grid;gap:6px;min-height:96px}
+.trap .ic{width:38px;height:38px;border-radius:10px;background:var(--kraft2);display:grid;place-items:center;color:var(--dark)}
+.trap b{font-family:Archivo,sans-serif;font-size:16px;line-height:1.15}
+.trap small{color:var(--mute)}
+.trap[aria-pressed=true]{background:var(--dark);color:var(--cream);border-color:var(--dark)}
+.trap[aria-pressed=true] small{color:#cdb894}.trap[aria-pressed=true] .ic{background:var(--red);color:#fff}
+.chips{display:flex;gap:8px;overflow-x:auto;padding-bottom:4px;scrollbar-width:none}
+.chip{flex:none;border:2px solid var(--line);background:var(--card);border-radius:99px;padding:8px 14px;min-height:44px;font-weight:700}
+.chip[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.filterline{display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin:14px 0 10px}
+.filterline h2{font-size:22px}
+.filterline .clear{margin-left:auto;background:none;border:0;color:var(--red);font-weight:700;min-height:44px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,230px),1fr));gap:12px}
+.pcard{text-align:left;background:var(--card);border:2px solid var(--line);border-radius:16px;padding:14px;display:flex;flex-direction:column;gap:8px;transition:transform .15s,border-color .15s}
+.pcard:hover{transform:translateY(-2px);border-color:var(--kraft)}
+.pcard .top{display:flex;align-items:center;gap:8px;color:var(--mute);font-size:13px;font-weight:600}
+.pcard b{font-family:Archivo,sans-serif;font-size:18px;line-height:1.15}
+.meter{display:flex;gap:3px}.meter i{height:8px;border-radius:3px;flex:1}
+.mlegend{font-size:13px;color:var(--mute)}
+.stamp{align-self:flex-start;color:var(--red);border:2px solid var(--red);border-radius:5px;padding:1px 7px;font:800 13px Archivo,sans-serif;transform:rotate(-2deg)}
+.stamp.ok{color:#2f7a3a;border-color:#2f7a3a}
+.xmas{margin-top:26px;background:var(--red);color:#fff;border-radius:18px;padding:18px;display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:16px;align-items:center}
+.xmas h3{font-size:22px}.xmas p{margin:4px 0 0}
+.xmas .btn{background:#fff;color:var(--red)}
+@media(max-width:600px){.xmas{grid-template-columns:1fr}.xmas svg{display:none}}
+.how{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:12px}
+.how div{background:var(--card);border-radius:14px;padding:14px;border:2px solid var(--line)}
+.how b{display:block;font-family:Archivo,sans-serif;font-size:17px;margin:6px 0 2px}
+.how span{color:var(--mute);font-size:15px}
+.how em{font:900 26px Archivo,sans-serif;font-style:normal;color:var(--red)}
+.empty{color:var(--mute);padding:10px 0}
+.allbtn{margin-top:14px;width:100%}
+#popular{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:12px;padding:4px 2px 10px;scrollbar-width:thin}
+#popular .pcard{flex:0 0 min(78%,250px);scroll-snap-align:start}
+.swipe{font-size:14px;color:var(--mute);margin:-2px 0 6px}
+.asearch{margin-top:16px;max-width:620px}
+.tchips{margin-top:8px}.tchips .chip{font-size:14px;display:inline-flex;align-items:center;gap:6px}
+.sample{font-size:13px;color:var(--mute);margin-top:22px}
+</style>
+<section class="hero"><div class="wrap">
+<div>
+<span class="kicker"><i></i>Batterien nicht enthalten? Nicht mehr mit uns.</span>
+<h1>Was nicht in der Schachtel ist.</h1>
+<p>Gib ein Produkt ein und sieh sofort, was du noch brauchst, damit es am ersten Tag läuft. Mit Passt-Check, damit du nichts Falsches kaufst.</p>
+<form class="search" id="sform" role="search">
+<input id="q" type="search" placeholder="z. B. Raspberry Pi, Drohne, PS5" aria-label="Produkt suchen" autocomplete="off">
+<button class="btn red" type="submit">Prüfen</button>
+<div class="sugg hidden" id="sugg"></div>
+</form>
+<div class="quick">
+<button class="btn" id="scan" type="button"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 7V4h3M18 4h3v3M21 17v3h-3M6 20H3v-3M7 8v8M10 8v8M13 8v8M16 8v8"/></svg>Barcode scannen</button>
+<button class="btn" id="paste" type="button"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M10 14a4 4 0 0 0 5.7 0l3-3a4 4 0 0 0-5.7-5.7l-1 1M14 10a4 4 0 0 0-5.7 0l-3 3a4 4 0 0 0 5.7 5.7l1-1"/></svg>Link einfügen</button>
+</div>
+</div>
+<div class="art"><svg viewBox="0 0 440 410" role="img" aria-label="Geöffnete Verpackung: Gerät und Kabel sind dabei, Akku, Speicherkarte und Netzteil fehlen">
+<path d="M34 44 L406 44 L392 8 L48 8Z" fill="#e2b679"/><path d="M34 44 L406 44" stroke="#a8743a" stroke-width="2"/>
+<text x="220" y="32" text-anchor="middle" font-family="Archivo,sans-serif" font-weight="800" font-size="13" fill="#7a4e22" letter-spacing="3">LIEFERUMFANG</text>
+<rect x="20" y="44" width="400" height="300" rx="12" fill="#c48a49"/>
+<rect x="34" y="58" width="372" height="272" rx="8" fill="#8a5a2b"/>
+<rect x="44" y="68" width="352" height="252" rx="10" fill="#2a221b"/>
+<rect x="60" y="84" width="196" height="122" rx="26" fill="#15100c"/>
+<rect x="64" y="88" width="188" height="114" rx="24" fill="#3b4859"/>
+<rect x="104" y="100" width="108" height="74" rx="8" fill="#0f161e"/><path d="M110 106h40l-30 62h-10z" fill="#ffffff10"/>
+<circle cx="84" cy="130" r="11" fill="#2a3442"/><path d="M84 122v16M76 130h16" stroke="#8fa0b4" stroke-width="3" stroke-linecap="round"/>
+<circle cx="232" cy="122" r="6" fill="#d9291c"/><circle cx="232" cy="142" r="6" fill="#efcf86"/>
+<rect x="128" y="184" width="60" height="6" rx="3" fill="#2a3442"/>
+<g transform="translate(184 74)"><rect width="64" height="24" rx="12" fill="#2f8a43"/><path d="M12 12l5 5 9-10" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><text x="44" y="17" text-anchor="middle" font-family="Inter,sans-serif" font-weight="700" font-size="12" fill="#fff">dabei</text></g>
+<rect x="274" y="84" width="106" height="84" rx="16" fill="#15100c"/>
+<g fill="none" stroke="#e9dcc6" stroke-width="5"><ellipse cx="320" cy="126" rx="30" ry="24"/><ellipse cx="320" cy="126" rx="20" ry="15"/></g>
+<rect x="348" y="96" width="18" height="12" rx="2" fill="#e9dcc6"/><path d="M350 108 q4 10 -8 16" fill="none" stroke="#e9dcc6" stroke-width="5"/>
+<g transform="translate(295 74)"><rect width="64" height="24" rx="12" fill="#2f8a43"/><path d="M12 12l5 5 9-10" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><text x="44" y="17" text-anchor="middle" font-family="Inter,sans-serif" font-weight="700" font-size="12" fill="#fff">dabei</text></g>
+<rect x="60" y="224" width="96" height="82" rx="12" fill="#15100c"/>
+<rect x="84" y="236" width="48" height="60" rx="8" fill="none" stroke="#ff5a4a" stroke-width="3" stroke-dasharray="8 3" stroke-linejoin="round" class="slot"/><path d="M98 236v-6h20v6" fill="none" stroke="#ff5a4a" stroke-width="3" stroke-dasharray="8 3" stroke-linejoin="round" class="slot"/>
+<rect x="172" y="224" width="78" height="82" rx="12" fill="#15100c"/>
+<path d="M190 240h30l12 12v42h-42z" fill="none" stroke="#ff5a4a" stroke-width="3" stroke-dasharray="8 3" stroke-linejoin="round" class="slot"/>
+<rect x="266" y="186" width="114" height="120" rx="12" fill="#15100c"/>
+<path d="M300 212v20M346 212v20M288 232h70v26a35 35 0 0 1-70 0z" fill="none" stroke="#ff5a4a" stroke-width="3" stroke-dasharray="8 3" stroke-linejoin="round" class="slot"/><path d="M323 293v8" fill="none" stroke="#ff5a4a" stroke-width="3" stroke-dasharray="8 3" stroke-linejoin="round" class="slot"/>
+<g transform="translate(108 300) rotate(0)"><g class="tag t1"><circle r="4" fill="#f6ecdb"/><path d="M0 0 L0 46" stroke="#f6ecdb" stroke-width="1.6"/><path d="M-36 46 h72 a5 5 0 0 1 5 5 v36 a5 5 0 0 1-5 5 h-72 a5 5 0 0 1-5-5 v-36 a5 5 0 0 1 5-5z" fill="#d9291c" stroke="#1d1813" stroke-width="2"/><circle cx="0" cy="53" r="3" fill="#1d1813"/><text x="0" y="71" text-anchor="middle" font-family="Inter,sans-serif" font-weight="700" font-size="11" fill="#ffe3df">Akku</text><text x="0" y="87" text-anchor="middle" font-family="Archivo,sans-serif" font-weight="900" font-size="16" fill="#fff" letter-spacing=".5">FEHLT</text></g></g>
+<g transform="translate(211 300) rotate(0)"><g class="tag t2"><circle r="4" fill="#f6ecdb"/><path d="M0 0 L0 52" stroke="#f6ecdb" stroke-width="1.6"/><path d="M-36 52 h72 a5 5 0 0 1 5 5 v36 a5 5 0 0 1-5 5 h-72 a5 5 0 0 1-5-5 v-36 a5 5 0 0 1 5-5z" fill="#d9291c" stroke="#1d1813" stroke-width="2"/><circle cx="0" cy="59" r="3" fill="#1d1813"/><text x="0" y="77" text-anchor="middle" font-family="Inter,sans-serif" font-weight="700" font-size="11" fill="#ffe3df">Speicherkarte</text><text x="0" y="93" text-anchor="middle" font-family="Archivo,sans-serif" font-weight="900" font-size="16" fill="#fff" letter-spacing=".5">FEHLT</text></g></g>
+<g transform="translate(323 300) rotate(0)"><g class="tag t3"><circle r="4" fill="#f6ecdb"/><path d="M0 0 L0 44" stroke="#f6ecdb" stroke-width="1.6"/><path d="M-36 44 h72 a5 5 0 0 1 5 5 v36 a5 5 0 0 1-5 5 h-72 a5 5 0 0 1-5-5 v-36 a5 5 0 0 1 5-5z" fill="#d9291c" stroke="#1d1813" stroke-width="2"/><circle cx="0" cy="51" r="3" fill="#1d1813"/><text x="0" y="69" text-anchor="middle" font-family="Inter,sans-serif" font-weight="700" font-size="11" fill="#ffe3df">Netzteil</text><text x="0" y="85" text-anchor="middle" font-family="Archivo,sans-serif" font-weight="900" font-size="16" fill="#fff" letter-spacing=".5">FEHLT</text></g></g>
+</svg></div>
+</div></section>
+
+<div class="wrap">
+<div class="stats"><div class="stat"><b id="stP"></b><span>Produkte geprüft</span></div><div class="stat"><b id="stI"></b><span>fehlende Teile erfasst</span></div><div class="stat"><b id="stM"></b><span>Pflicht-Teile, ohne die nichts läuft</span></div></div>
+
+<section class="sec"><h2>Typische Fallen</h2><p>Tippe eine Falle an und sieh alle Produkte, die davon betroffen sind.</p><div class="traps" id="traps"></div></section>
+
+<section class="sec"><h2>Oft geprüft</h2><p>Diese Produkte schauen sich gerade die meisten an. Zum Blättern wischen.</p>
+<div class="grid" id="popular"></div>
+<a class="btn dark allbtn" href="#alle" id="allbtn"></a>
+</section>
+
+<div class="xmas">
+<svg width="56" height="56" viewBox="0 0 56 56" aria-hidden="true"><rect x="6" y="20" width="44" height="32" rx="4" fill="#fff"/><rect x="24" y="20" width="8" height="32" fill="#d9291c"/><rect x="4" y="14" width="48" height="10" rx="3" fill="#fff"/><path d="M28 14c-6-10-16-6-10 0M28 14c6-10 16-6 10 0" stroke="#fff" stroke-width="4" fill="none"/></svg>
+<div><h3>Geschenk unterm Baum?</h3><p>Prüf jetzt, was du dazulegen musst. Batterien sind fast nie dabei.</p></div>
+<button class="btn" id="giftgo" type="button">Geschenk prüfen</button>
+</div>
+
+<section class="sec"><h2>So funktioniert's</h2><p>Drei Schritte, keine zehn Tabs.</p>
+<div class="how"><div><em>1</em><b>Produkt finden</b><span>Suchen, Barcode scannen oder Link einfügen.</span></div><div><em>2</em><b>Lücken sehen</b><span>Pflicht, Empfohlen und Später, mit Passt-Check.</span></div><div><em>3</em><b>Gezielt kaufen</b><span>Hab-ich-schon abhaken, Rest auf die Liste, fertig.</span></div></div>
+</section>
+<p class="sample">Beispieldaten im Prototyp. Preise sind grobe Richtwerte und kommen in der fertigen App live von den Shops.</p>
+</div>
+</main>
+
+<main id="view-alle" class="view hidden">
+<section class="lhead"><div class="wrap"><h1>Alle Produkte</h1><p id="acount"></p>
+<form class="search asearch" id="aform" role="search"><input id="aq" type="search" placeholder="Produkt oder Teil suchen" aria-label="Alle Produkte durchsuchen" autocomplete="off"><button class="btn red" type="submit">Suchen</button></form>
+</div></section>
+<div class="wrap">
+<section class="sec" style="padding-top:18px">
+<div class="chips" id="cats" aria-label="Bereiche"></div>
+<div class="chips tchips" id="tchips" aria-label="Fallen"></div>
+<div class="filterline"><h2 id="listtitle">Alle Produkte</h2><button class="clear hidden" id="clear" type="button">Filter löschen</button></div>
+<div class="grid" id="results"></div>
+<p class="empty hidden" id="none">Noch nicht in unserer Liste. <a href="#melden">Produkt melden</a>, wir ergänzen es.</p>
+</section>
+</div>
+</main>
+
+<main id="view-produkt" class="view hidden">
+<style>
+.phead{background:#dfb273;color:#1d1813;border-bottom:10px solid var(--tape)}
+.phead .wrap{padding-top:16px;padding-bottom:22px}
+.crumb{background:none;border:0;padding:6px 0;font-weight:800;color:#1d1813;display:inline-flex;align-items:center;gap:6px;min-height:44px}
+.phead .row{display:grid;grid-template-columns:minmax(0,1fr) 170px;gap:18px;align-items:center}
+.phead small{font-weight:800;font-size:14px;background:#1d1813;color:#f6ecdb;padding:3px 9px;border-radius:99px;display:inline-block}
+.phead h1{font-size:clamp(28px,6.5vw,44px);font-weight:900;margin:4px 0 8px}
+.phead .lead{font-size:17px;font-weight:500;max-width:46ch}
+.box svg{width:100%;height:auto;display:block}
+@media(max-width:560px){.phead .row{grid-template-columns:minmax(0,1fr) 110px}}
+.gift{display:flex;align-items:center;gap:10px;margin-top:14px;font-weight:800}
+.sw{width:54px;height:32px;border-radius:99px;border:0;background:var(--dark);position:relative;flex:none}
+.sw::after{content:"";position:absolute;top:4px;left:4px;width:24px;height:24px;border-radius:50%;background:var(--cream);transition:left .2s}
+.sw[aria-checked=true]{background:var(--red)}.sw[aria-checked=true]::after{left:26px}
+.sum{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-top:-26px;position:relative}
+.sbox{background:var(--card);border:2px solid var(--line);border-radius:14px;padding:12px;text-align:left}
+.sbox b{display:block;font:900 30px/1 Archivo,sans-serif}
+.sbox span{font-size:14px;font-weight:700}
+.sbox[aria-pressed=true]{border-color:var(--ink);box-shadow:0 4px 0 var(--ink)}
+.cost{background:var(--card);border:2px solid var(--ink);border-radius:16px;padding:16px;margin-top:14px}
+.cost .big{display:flex;align-items:baseline;gap:10px;flex-wrap:wrap}
+.cost .big b{font:900 clamp(28px,6vw,38px) Archivo,sans-serif}
+.cost .big span{color:var(--mute)}
+.cbar{display:flex;height:16px;border-radius:8px;overflow:hidden;margin:12px 0 8px;background:var(--line)}
+.cbar i{display:block;height:100%}
+.legend{display:flex;gap:14px;flex-wrap:wrap;font-size:14px;color:var(--mute)}
+.legend span::before{content:"";display:inline-block;width:10px;height:10px;border-radius:3px;margin-right:6px;background:var(--c)}
+.cost .acts{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}
+.giftnote{background:var(--red);color:#fff;border-radius:14px;padding:12px 14px;margin-top:14px;font-weight:600}
+.tier{margin-top:24px}
+.tier h2{font-size:22px;display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.tier h2 em{font-style:normal;font:500 15px Inter,sans-serif;color:var(--mute)}
+.dot{width:14px;height:14px;border-radius:4px;flex:none}
+.item{background:var(--card);border:2px solid var(--line);border-radius:16px;padding:14px;margin-top:10px;display:grid;grid-template-columns:44px minmax(0,1fr);gap:12px}
+.item.must{border-left:6px solid var(--red)}
+.item.have{opacity:.55}.item.have h3{text-decoration:line-through}
+.item .ic{width:44px;height:44px;border-radius:12px;background:var(--kraft2);display:grid;place-items:center;color:var(--dark)}
+.item h3{font-size:18px}
+.item p{margin:4px 0 0}
+.fit{margin-top:8px;background:light-dark(#fff0c4,#3a2e14);border-radius:10px;padding:8px 10px;font-size:15px}
+.fit b{color:light-dark(#7a4b00,#efcf86)}
+.law{margin-top:8px;background:light-dark(#fde3df,#3a1a16);border-radius:10px;padding:8px 10px;font-size:15px}
+.acts{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px;align-items:center}
+.have-t{display:inline-flex;align-items:center;gap:8px;font-weight:600;min-height:44px;padding-right:6px;cursor:pointer}
+.have-t input{width:22px;height:22px;accent-color:var(--red)}
+.price{margin-left:auto;font-weight:700;color:var(--mute)}
+.added{background:var(--ink)!important;color:var(--bg)!important;border-color:var(--ink)!important}
+.bestnote{display:flex;gap:8px;align-items:flex-start;margin:12px 0 0;font-size:15px;color:var(--mute)}.bestnote .ico{color:#2f8a43;margin-top:1px}
+.btn.best{background:var(--red);color:#fff}
+.best{display:flex;flex-direction:column;align-items:flex-start;gap:0;line-height:1.15;padding:9px 16px}
+.best small{font-weight:600;font-size:12px;opacity:.8}
+.cmp{margin-top:10px;border-top:1px dashed var(--line);padding-top:6px}
+.cmp summary{cursor:pointer;font-weight:700;font-size:15px;min-height:40px;display:flex;align-items:center;gap:6px;color:var(--mute)}
+.cmp summary::marker{content:""}.cmp summary::before{content:"▸";transition:transform .15s}.cmp[open] summary::before{transform:rotate(90deg)}
+.offer{display:flex;align-items:center;gap:10px;padding:8px 10px;border-radius:10px;text-decoration:none;color:var(--ink);font-weight:600}
+.offer:hover{background:var(--bg)}
+.offer .op{margin-left:auto;font-weight:800}
+.offer .bp{background:#2f8a43;color:#fff;font-size:11px;font-weight:800;padding:2px 7px;border-radius:99px}
+.offer .sv{font-size:13px;color:#2f8a43;font-weight:700}
+.alt{margin-top:8px;font-size:14px;color:var(--mute);display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+.alt a{color:var(--ink);font-weight:700;padding:8px 12px;border:2px solid var(--line);border-radius:99px;text-decoration:none;min-height:40px;display:inline-flex;align-items:center}
+.report{margin-top:28px;border:2px dashed var(--kraft);border-radius:16px;padding:16px;display:flex;gap:12px;align-items:center;flex-wrap:wrap}
+.report .btn{margin-left:auto}
+.more{margin-top:28px}
+.more h2{font-size:22px;margin-bottom:10px}
+</style>
+<section class="phead"><div class="wrap">
+<button class="crumb" id="back" type="button"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M15 5l-7 7 7 7"/></svg>Zurück</button>
+<div class="row">
+<div><small id="pcat"></small><h1 id="pname"></h1><div class="lead" id="pline"></div>
+<div class="gift"><button class="sw" id="giftsw" role="switch" aria-checked="false" aria-label="Geschenk-Modus"></button><span>Geschenk-Modus</span></div></div>
+<div class="box" id="pbox"></div>
+</div>
+<div style="height:26px"></div>
+</div></section>
+<div class="wrap">
+<div class="sum" id="sum"></div>
+<div id="giftnote" class="giftnote hidden"></div>
+<div class="cost">
+<div class="big"><span>Echter Startpreis</span><b id="ptotal"></b></div>
+<div class="cbar" id="pbar"></div>
+<div class="legend" id="plegend"></div>
+<p class="bestnote"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 12l6 6L21 6"/></svg>Zu jedem Teil findest du passende Angebote bei Amazon, Otto und Conrad. Die Preise sind Richtwerte, der genaue Preis steht im Shop.</p>
+<div class="acts"><button class="btn red" id="addall" type="button">Alle Pflicht-Teile auf meine Liste</button></div>
+</div>
+<div id="tiers"></div>
+<div class="report"><div><b>Dir hat noch etwas gefehlt?</b><br><span style="color:var(--mute)">Sag es uns, dann wissen es die Nächsten.</span></div><a class="btn red" href="#melden" id="repbtn">Das hat mir gefehlt</a></div>
+<section class="more"><h2>Auch oft vergessen</h2><div class="grid" id="similar"></div></section>
+</div>
+</main>
+
+<main id="view-liste" class="view hidden">
+<style>
+.lhead{background:#dfb273;color:#1d1813;padding:24px 0;border-bottom:10px solid var(--tape)}
+.lhead h1{font-size:clamp(30px,7vw,44px);font-weight:900}
+.lhead p{margin:6px 0 0}
+.lsum{display:flex;gap:12px;flex-wrap:wrap;align-items:baseline;margin-top:16px}
+.lsum b{font:900 28px Archivo,sans-serif}
+.lgroup{margin-top:20px}
+.lgroup h2{font-size:19px;margin-bottom:4px}
+.lrow{display:flex;gap:12px;align-items:center;background:var(--card);border:2px solid var(--line);border-radius:14px;padding:8px 10px;margin-top:8px}
+.lrow input{width:24px;height:24px;accent-color:var(--red);flex:none}
+.lrow.done .lt{text-decoration:line-through;color:var(--mute)}
+.lrow .lt{flex:1;text-align:left;background:none;border:0;padding:6px 0;font:inherit;color:inherit;cursor:pointer;min-height:44px}.lrow .lt small{color:var(--red);font-weight:600}
+.item.flash{box-shadow:0 0 0 4px var(--red);transition:box-shadow .3s}.lrow small{display:block;color:var(--mute)}
+.lbest{display:flex;flex-direction:column;align-items:flex-end;line-height:1.1;text-decoration:none}.lbest small{color:var(--mute);font-weight:600;font-size:12px}
+.lrow a{font-weight:700;color:var(--red);flex:none;padding:8px 5px;font-size:14px}
+.lrow .x{border:0;background:none;font-size:24px;width:44px;height:44px;flex:none;color:var(--mute)}
+</style>
+<section class="lhead"><div class="wrap"><h1>Meine Einkaufsliste</h1><p>Alles, was dir noch fehlt, nach Produkt sortiert.</p></div></section>
+<div class="wrap"><div class="lsum" id="lsum"></div><div id="litems"></div><p class="empty" id="lempty">Noch leer. Tippe bei einem Teil auf „Auf meine Liste“.</p></div>
+</main>
+
+<main id="view-melden" class="view hidden">
+<style>
+.mform{display:grid;gap:14px;margin-top:18px;max-width:620px}
+.mform label{font-weight:700;display:grid;gap:6px}
+.mform input,.mform textarea,.mform select{border:2px solid var(--line);background:var(--card);border-radius:12px;padding:11px;font-size:16px;font-weight:400}
+.ok{background:var(--card);border:2px solid var(--red);border-radius:16px;padding:16px;margin-top:18px;max-width:620px}
+.ok ul{margin:10px 0 0;padding-left:20px}.ok li{overflow-wrap:anywhere}
+.opt{font-weight:500;color:var(--mute);font-size:14px}
+.lfield{display:flex;gap:8px}.lfield input{flex:1}
+.paste{min-height:44px;padding:8px 12px;font-size:15px}
+.lhint{font-weight:600;color:#2f7a3a;min-height:0}.lhint.bad{color:var(--red)}
+</style>
+<section class="lhead"><div class="wrap"><h1>Das hat mir gefehlt</h1><p>Deine Meldung macht die Liste für alle besser.</p></div></section>
+<div class="wrap">
+<form class="mform" id="mform">
+<label>Welches Produkt?<input id="mprod" required placeholder="z. B. Bohrhammer XY"></label>
+<label>Link zum Produkt <span class="opt">optional</span><span class="lfield"><input id="mlink" type="url" inputmode="url" placeholder="https://www.amazon.de/..."><button class="btn ghost paste" type="button" data-paste="mlink">Einfügen</button></span><small class="lhint" id="mlinkhint"></small></label>
+<label>Was war nicht dabei?<input id="mitem" required placeholder="z. B. Bohrer, Koffer"></label>
+<label>Link zum fehlenden Teil <span class="opt">optional</span><span class="lfield"><input id="mpart" type="url" inputmode="url" placeholder="https://..."><button class="btn ghost paste" type="button" data-paste="mpart">Einfügen</button></span><small class="lhint" id="mparthint"></small></label>
+<label>Wie wichtig?<select id="mtier"><option>Pflicht, ging ohne gar nicht</option><option>Empfohlen</option><option>Später nötig</option></select></label>
+<label>Kurzer Hinweis (optional)<textarea id="mnote" rows="3"></textarea></label>
+<button class="btn red" type="submit">Meldung absenden</button>
+</form>
+<div class="ok hidden" id="mok"><b>Danke!</b> Dein Mailprogramm öffnet sich mit der fertigen Meldung. Du musst nur noch auf Senden tippen.<ul id="msum"></ul><button class="btn ghost" type="button" id="magain" style="margin-top:12px">Noch etwas melden</button></div>
+</div>
+</main>
+
+<style>
+nav.bar{position:fixed;left:0;right:0;bottom:0;background:var(--dark);display:grid;grid-template-columns:repeat(3,1fr);padding-bottom:env(safe-area-inset-bottom);z-index:20}
+nav.bar a{color:#cdb894;text-decoration:none;display:flex;flex-direction:column;align-items:center;gap:2px;padding:9px 4px;font-weight:700;font-size:13px;min-height:60px}
+nav.bar a[aria-current=page]{color:#fff;box-shadow:inset 0 4px 0 var(--red)}
+nav.bar .n{position:relative;display:block;height:22px}
+nav.bar sup{position:absolute;top:-6px;right:-14px;background:var(--red);color:#fff;border-radius:99px;padding:0 6px;font-size:11px;line-height:17px}
+.legal{font-size:13px;color:var(--mute);padding:30px 16px 10px;text-align:center}
+dialog{border:0;border-radius:18px;padding:20px;max-width:440px;width:calc(100% - 32px);background:var(--card);color:var(--ink)}
+dialog::backdrop{background:#000a}
+dialog h3{font-size:22px;margin-bottom:8px}
+dialog .chips{flex-wrap:wrap;margin-top:12px}
+dialog input{width:100%;border:2px solid var(--line);background:var(--bg);border-radius:12px;padding:11px;font-size:16px;margin-top:6px}
+.dacts{display:flex;gap:8px;justify-content:flex-end;margin-top:14px}
+.legal .flinks a{color:var(--mute);font-weight:700}.legal p{margin:4px auto;max-width:70ch}
+.dnav{display:none}
+@media(min-width:1000px){
+body{padding-bottom:0}
+.wrap{max-width:1320px;padding:0 32px}
+nav.bar{display:none}
+.dnav{display:flex;gap:4px;order:2}
+.dnav a{color:#cdb894;text-decoration:none;font-weight:700;padding:10px 14px;border-radius:10px;position:relative}
+.dnav a:hover{color:#fff;background:#2e261e}
+.dnav a[aria-current=page]{color:#fff;background:#2e261e;box-shadow:inset 0 -3px 0 var(--red)}
+.dnav sup{background:var(--red);color:#fff;border-radius:99px;padding:0 6px;font-size:11px;line-height:17px;margin-left:2px}
+header.top .wrap{padding-top:12px;padding-bottom:12px}
+.tsearch{order:1;flex:0 1 340px;margin-left:auto}.proto{order:3}
+.hero .wrap{padding-top:64px;padding-bottom:72px;gap:56px}
+.hero h1{font-size:64px}
+.grid{grid-template-columns:repeat(auto-fill,minmax(250px,1fr))!important}
+#popular{overflow:visible;display:grid;grid-template-columns:repeat(4,minmax(0,1fr))}
+#popular .pcard{flex:none}
+.swipe{display:none}
+.chips{flex-wrap:wrap;overflow:visible}
+#view-produkt .wrap>.tiers-layout{display:grid}
+.toast{bottom:24px}
+}
+@media(min-width:1000px){#tiers{display:grid;grid-template-columns:repeat(auto-fit,minmax(380px,1fr));gap:0 28px;align-items:start}}
+.toast{position:fixed;left:50%;bottom:84px;transform:translateX(-50%);background:var(--dark);color:var(--cream);padding:10px 16px;border-radius:12px;font-weight:600;z-index:30;box-shadow:0 6px 20px #0004}
+</style>
+<footer class="legal"><p>Links zu Shops können Partnerlinks sein (Amazon, Awin). Kaufst du darüber, bekommen wir eine kleine Provision. Für dich ändert sich am Preis nichts. Preise sind Richtwerte ohne Gewähr.</p><p class="flinks"><a href="impressum.html">Impressum</a> · <a href="datenschutz.html">Datenschutz</a> · <a href="https://nounnounstudio.github.io/">NOUN Studio</a></p></footer>
+<nav class="bar" aria-label="Hauptmenü">
+<a href="#start" data-v="start"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="6"/><path d="M20 20l-4.5-4.5"/></svg>Prüfen</a>
+<a href="#liste" data-v="liste"><span class="n"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 6h11M9 12h11M9 18h11M4 6h.01M4 12h.01M4 18h.01"/></svg><sup id="lcount" class="lc">0</sup></span>Liste</a>
+<a href="#melden" data-v="melden"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 21V4h12l-2 4 2 4H4"/></svg>Melden</a>
+</nav>
+<dialog id="dlg"><h3 id="dtitle"></h3><div id="dbody"></div><div class="dacts"><button class="btn ghost" id="dclose" type="button">Schließen</button></div></dialog>
+<div class="toast hidden" id="toast" role="status"></div>
+
+<script>
+{
+const TAG='DEINTAG-21';
+const AWIN_ID='3187648';
+const awin=(mid,url)=>'https://www.awin1.com/cread.php?awinmid='+mid+'&awinaffid='+AWIN_ID+'&ued='+encodeURIComponent(url);
+// Echte Preise erst, wenn Amazon-Schnittstelle und Awin-Feeds angebunden sind. Bis dahin keine erfundenen Preise zeigen.
+const LIVE_PRICES=false;
+// Partnerstatus: auf true setzen, sobald der Shop die Bewerbung angenommen hat
+const OK={amazon:!TAG.startsWith('DEIN'),otto:false,conrad:false};
+const SHOPS=[
+{k:'amazon',n:'Amazon',u:q=>'https://www.amazon.de/s?k='+encodeURIComponent(q)+(OK.amazon?'&tag='+TAG:'')},
+{k:'otto',n:'Otto',u:q=>{const d='https://www.otto.de/suche/'+encodeURIComponent(q)+'/';return OK.otto?awin(14336,d):d}},
+{k:'conrad',n:'Conrad',u:q=>{const d='https://www.conrad.de/de/search.html?search='+encodeURIComponent(q);return OK.conrad?awin(11354,d):d}}];
+const S=k=>SHOPS.find(s=>s.k===k)||SHOPS[0];
+const shopLink=(q,k='amazon')=>S(k).u(q);
+// Prototyp: Preise je Shop simuliert, in der echten App live aus Amazon-Schnittstelle und Awin-Produktfeeds
+const hsh=s=>[...s].reduce((a,c)=>(a*31+c.charCodeAt(0))>>>0,7);
+const offers=(q,base)=>SHOPS.map((s,j)=>{const f=1+(((hsh(q+s.k)%17)-8)/100);return {k:s.k,n:s.n,price:Math.max(1,Math.round(base*f)),url:shopLink(q,s.k)}}).sort((a,b)=>a.price-b.price);
+const eur2=n=>n.toLocaleString('de-DE')+' €';
+const LA='target="_blank" rel="noopener sponsored"';
+const bestBtn=(q,base)=>{if(LIVE_PRICES){const o=offers(q,base)[0];return `<a class="btn dark best" href="${o.url}" ${LA}>Zum Bestpreis · ca. ${eur2(o.price)}<small>bei ${o.n}</small></a>`}return `<a class="btn dark best" href="${shopLink(q)}" ${LA}>Bei Amazon ansehen<small>${base?'Richtwert ca. '+eur2(base):'Passende Angebote'}</small></a>`};
+const cmpBox=(q,base)=>{if(LIVE_PRICES){const os=offers(q,base),sv=os[os.length-1].price-os[0].price;return `<details class="cmp"><summary>Preise vergleichen${sv?` · bis zu ${eur2(sv)} sparen`:''}</summary>${os.map((o,j)=>`<a class="offer" href="${o.url}" ${LA}>${o.n}${j===0?'<span class="bp">Bestpreis</span>':''}<span class="op">ca. ${eur2(o.price)}</span></a>`).join('')}</details>`}return `<details class="cmp"><summary>Auch in anderen Shops suchen</summary>${SHOPS.slice(1).map(s=>`<a class="offer" href="${s.u(q)}" ${LA}>${s.n}<span class="op">Ansehen ›</span></a>`).join('')}</details>`};
+
+const ICON={
+A:'<path d="M7 4h10v17H7z"/><path d="M10 2h4v2h-4z"/><path d="M12 9l-2 4h4l-2 4"/>',
+S:'<path d="M9 2v5M15 2v5M6 7h12v4a6 6 0 0 1-12 0z"/><path d="M12 17v5"/>',
+M:'<path d="M6 2h9l3 3v17H6z"/><path d="M9 5v3M12 5v3M15 5v3"/>',
+B:'<rect x="4" y="8" width="15" height="9" rx="2"/><path d="M19 11h2v3h-2M8 12.5h4M10 10.5v4"/>',
+K:'<path d="M4 12h5M15 12h5M9 8h6v8H9z"/><path d="M4 9v6M20 9v6"/>',
+V:'<path d="M20 7a8 8 0 1 0 1 6"/><path d="M20 3v4h-4"/>',
+X:'<path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/>',
+Z:'<circle cx="12" cy="12" r="3"/><path d="M12 2v3M12 19v3M4.2 4.2l2.1 2.1M17.7 17.7l2.1 2.1M2 12h3M19 12h3M4.2 19.8l2.1-2.1M17.7 6.3l2.1-2.1"/>',
+R:'<path d="M9 4c-2 0-3 1-3 3s2 3 5 4 4 2 4 4-1 3-3 3M15 20c2 0 3-1 3-3s-2-3-5-4-4-2-4-4 1-3 3-3"/>',
+G:'<rect x="3" y="7" width="18" height="10" rx="5"/><path d="M8 10v4M6 12h4M15 11h.01M17 13h.01"/>'};
+const ic=(k,s=22)=>`<svg width="${s}" height="${s}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${ICON[k]||ICON.Z}</svg>`;
+const TRAPS=[['A','Ohne Akku','Solo-Geräte, Kameras'],['S','Ohne Netzteil','Handys, Uhren, E-Reader'],['M','Ohne Speicher','Kameras, Konsolen, Drohnen'],['B','Batterien fehlen','Spielzeug, Fernbedienungen'],['K','Kabel oder Adapter','Drucker, Laptops, Beamer'],['V','Verbrauchsteile','Filter, Beutel, Klingen'],['R','Pflicht ohne Shop','Versicherung, Schein, Anmeldung'],['G','Ohne Spiel','Konsolen ohne Bundle']];
+const CATS=['Alle','Technik','Konsolen','Werkzeug','Haushalt','Garten','Spielzeug','Hobby','Auto & Rad','Outdoor'];
+const CI={Technik:'M',Konsolen:'G',Werkzeug:'A',Haushalt:'V',Garten:'V',Spielzeug:'B',Hobby:'Z','Auto & Rad':'K',Outdoor:'X'};
+// [Stufe, Name, Warum, Passt-Check, Preis, Suchbegriff, Falle]
+const P=[
+{id:'raspberry-pi-5',n:'Raspberry Pi 5 (8 GB)',c:'Technik',k:'bastelrechner mini pc',price:90,items:[
+['P','USB-C-Netzteil 27 W','Im Karton ist nur die Platine. Ohne Strom startet nichts.','Normale Handy-Netzteile liefern oft zu wenig Strom, dann meldet der Pi Unterspannung. Nimm eins, das für den Pi 5 gemacht ist.',13,'Raspberry Pi 5 Netzteil 27W','S'],
+['P','microSD-Karte ab 32 GB','Darauf kommt das Betriebssystem.','Achte auf das Kennzeichen A2, dann startet alles spürbar schneller.',10,'microSD 64GB A2','M'],
+['P','Micro-HDMI-auf-HDMI-Kabel','Der Pi hat kleine Micro-HDMI-Buchsen, dein normales Kabel passt nicht.','',8,'Micro HDMI auf HDMI Kabel','K'],
+['E','Active Cooler','Unter Last wird der Pi 5 heiß und bremst sich selbst aus.','',6,'Raspberry Pi 5 Active Cooler','Z'],
+['E','Gehäuse','Schützt die offene Platine vor Staub und Kurzschluss.','Ein Gehäuse für den Pi 4 passt nicht, die Anschlüsse sitzen anders.',11,'Raspberry Pi 5 Gehäuse','X'],
+['S','Zweite microSD-Karte','Als Sicherung, falls die erste nach langem Betrieb ausfällt.','',10,'microSD 64GB A2','M']]},
+{id:'gopro-hero13',n:'GoPro HERO13 Black',c:'Technik',k:'actioncam kamera',price:400,items:[
+['P','microSD-Karte','Ohne Karte nimmt die Kamera nichts auf.','Für 5K-Video brauchst du eine schnelle Karte mit V30 oder UHS-3, sonst bricht die Aufnahme ab.',20,'microSD 128GB V30','M'],
+['E','Ersatzakku','Ein Akku hält bei 4K nicht den ganzen Tag.','Nur Akkus, die für dieses Modell freigegeben sind.',30,'GoPro HERO13 Akku','A'],
+['E','Halterungs-Set','Für Helm, Brust oder Lenker. Im Karton ist nur eine einfache Halterung.','',25,'GoPro Halterung Set','Z'],
+['S','Schutzlinse','Billiger zu tauschen als die ganze Kamera.','',12,'GoPro HERO13 Schutzlinse','X']]},
+{id:'galaxy-s25',n:'Samsung Galaxy S25',c:'Technik',k:'handy smartphone samsung',price:900,items:[
+['P','USB-C-Netzteil 25 W','Im Karton ist nur ein Kabel, kein Stecker.','Für Schnellladen braucht das Netzteil PPS-Unterstützung.',20,'Samsung 25W Netzteil','S'],
+['E','Hülle','Glasrückseite, der erste Sturz wird teuer.','',15,'Galaxy S25 Hülle','X'],
+['E','Panzerglas','Schützt das Display vor Kratzern.','Nur Glas für genau dieses Modell, sonst stört es den Fingerabdrucksensor.',12,'Galaxy S25 Panzerglas','X']]},
+{id:'iphone-17',n:'iPhone 17',c:'Technik',k:'apple handy smartphone',price:950,items:[
+['P','USB-C-Netzteil ab 20 W','Apple legt seit Jahren keinen Stecker mehr bei.','Ältere Lightning-Netzteile mit USB-A passen nicht zum USB-C-Kabel.',20,'USB-C Netzteil 20W','S'],
+['E','Hülle','Schützt Kanten und Kamera.','Hüllen fürs iPhone 16 passen meist nicht, die Kamera sitzt anders.',15,'iPhone 17 Hülle','X'],
+['E','Panzerglas','Gegen Kratzer im Display.','',12,'iPhone 17 Panzerglas','X']]},
+{id:'systemkamera',n:'Systemkamera für Einsteiger',c:'Technik',k:'kamera fotografie spiegellos',price:700,items:[
+['P','SD-Karte','Keine Kamera kommt mit Karte.','Für 4K-Video mindestens V30 oder U3.',25,'SD Karte 128GB V30','M'],
+['E','Ersatzakku','Spiegellose Kameras brauchen viel Strom.','Nur der Akkutyp, der für dein Modell angegeben ist.',40,'Kamera Ersatzakku','A'],
+['E','Externes Ladegerät','Bei vielen Modellen lädt der Akku nur in der Kamera über USB.','',25,'Kamera Akku Ladegerät','A'],
+['E','Kameratasche','Schützt Gehäuse und Objektiv unterwegs.','',30,'Kameratasche','X'],
+['S','UV- oder Schutzfilter','Schützt die Frontlinse vor Kratzern.','Durchmesser steht vorne am Objektiv, z. B. 49 mm.',20,'UV Filter 49mm','X']]},
+{id:'drucker-tinte',n:'Tintenstrahldrucker',c:'Technik',k:'drucker multifunktionsdrucker scanner',price:90,items:[
+['E','USB-Kabel','Liegt oft nicht bei, wenn der Drucker WLAN hat. Hilft, wenn das WLAN zickt.','Meist USB-A auf USB-B.',7,'USB Druckerkabel','K'],
+['S','Ersatzpatronen','Die Startpatronen sind oft nur teilweise gefüllt.','Nur Patronen mit der Nummer, die für dein Modell gilt.',35,'Druckerpatronen','V'],
+['S','Druckerpapier','Klingt banal, fehlt aber am ersten Abend oft.','',6,'Druckerpapier 500 Blatt','V']]},
+{id:'macbook-air',n:'MacBook Air',c:'Technik',k:'laptop notebook apple',price:1200,items:[
+['E','USB-C-Hub','Nur USB-C-Anschlüsse. Für USB-Stick, HDMI oder SD-Karte brauchst du einen Hub.','',30,'USB-C Hub HDMI','K'],
+['E','Laptop-Hülle','Schützt in Rucksack und Tasche.','Auf die Bildschirmgröße achten, 13 oder 15 Zoll.',20,'MacBook Air Hülle','X'],
+['S','Externe SSD für Backups','Der interne Speicher ist schnell voll, und Backups sind Gold wert.','',80,'Externe SSD 1TB','M']]},
+{id:'kindle',n:'E-Reader (Kindle)',c:'Technik',k:'ebook reader kindle',price:110,items:[
+['E','USB-C-Netzteil','Nur das Kabel liegt bei.','Ein kleines 5-W-Netzteil reicht völlig.',10,'USB-C Netzteil','S'],
+['E','Hülle mit Aufwachfunktion','Schützt das Display in der Tasche.','Hüllen sind modellgenau, nicht jede passt auf jede Generation.',20,'Kindle Hülle','X']]},
+{id:'smartwatch',n:'Smartwatch',c:'Technik',k:'uhr fitnessuhr garmin apple watch',price:300,items:[
+['E','USB-Netzteil','Meist liegt nur das Ladekabel bei.','',10,'USB Netzteil','S'],
+['E','Displayschutz','Uhren stoßen ständig irgendwo an.','Nur Schutzglas für genau deine Gehäusegröße.',10,'Smartwatch Schutzglas','X'],
+['S','Ersatz-Armband','Das Original-Armband nutzt sich ab.','Bandbreite in mm prüfen, z. B. 20 oder 22 mm.',15,'Uhrenarmband 22mm','Z']]},
+{id:'beamer',n:'Mini-Beamer',c:'Technik',k:'projektor heimkino',price:200,items:[
+['E','Streaming-Stick','Viele Beamer haben keine guten Apps an Bord.','HDMI-Anschluss prüfen, manche Sticks brauchen extra Strom.',40,'Streaming Stick 4K','Z'],
+['E','Leinwand','Auf der Raufasertapete wirkt jedes Bild matschig.','Bildformat 16:9 nehmen.',50,'Beamer Leinwand 16:9','Z'],
+['S','Langes HDMI-Kabel','Vom Laptop bis zum Beamer ist es oft weiter als gedacht.','',12,'HDMI Kabel 5m','K']]},
+{id:'drohne',n:'Kamera-Drohne unter 250 g',c:'Technik',k:'drohne quadrocopter dji',price:450,items:[
+['P','Drohnen-Haftpflicht','In Deutschland Pflicht für jede Drohne, auch die kleinen.','Viele private Haftpflichten schließen Drohnen aus. Prüfe deine Police oder schließe eine eigene ab.',0,'','R'],
+['P','Registrierung als Betreiber','Mit Kamera musst du dich beim Luftfahrt-Bundesamt registrieren und die Nummer an die Drohne kleben.','',0,'','R'],
+['P','microSD-Karte','Ohne Karte keine Fotos und Videos.','Für 4K-Video V30 oder U3.',20,'microSD 128GB V30','M'],
+['E','Ersatzakkus','Ein Akku reicht für rund 30 Minuten.','',50,'Drohne Ersatzakku','A'],
+['E','Ersatzpropeller','Der erste Baum kommt schneller als gedacht.','',10,'Drohne Propeller','V']]},
+{id:'3d-drucker',n:'3D-Drucker',c:'Technik',k:'3d druck filament',price:300,items:[
+['P','Filament','Im Karton ist meist nur eine Probe für einen Testdruck.','Für den Start PLA nehmen. Durchmesser prüfen, meist 1,75 mm.',20,'PLA Filament 1,75mm','V'],
+['E','Spachtel und Entgrater','Fertige Drucke lösen sich oft nur mit Werkzeug.','',12,'3D Druck Werkzeug Set','Z'],
+['S','Trockenbox für Filament','Feuchtes Filament druckt schlecht.','',35,'Filament Trockner','Z']]},
+{id:'ps5-pro',n:'PlayStation 5 Pro',c:'Konsolen',k:'ps5 playstation konsole sony',price:800,items:[
+['P','Mindestens ein Spiel','Kein Spiel im Karton. Am ersten Abend gibt es sonst nichts zu spielen.','',70,'PS5 Spiel','G'],
+['E','Laufwerk für Discs','Die Pro hat kein Laufwerk. Wer Spiele auf Disc hat, braucht es extra.','Es gibt ein eigenes Laufwerk von Sony zum Anstecken.',100,'PS5 Laufwerk','K'],
+['E','Vertikaler Standfuß','Liegt nicht bei, wird aber gebraucht, wenn die Konsole stehen soll.','',30,'PS5 Standfuß vertikal','Z'],
+['S','Zweiter Controller','Spätestens wenn Besuch mitspielen will.','',75,'DualSense Controller','Z']]},
+{id:'switch-2',n:'Nintendo Switch 2',c:'Konsolen',k:'nintendo konsole',price:470,items:[
+['P','Mindestens ein Spiel','Ohne Bundle ist kein Spiel dabei.','',80,'Switch 2 Spiel','G'],
+['E','microSD-Express-Karte','Der interne Speicher ist schnell voll.','Nur microSD Express funktioniert für Spiele. Normale Karten von der alten Switch gehen nicht.',50,'microSD Express 256GB','M'],
+['E','Schutztasche','Für unterwegs.','',20,'Switch 2 Tasche','X'],
+['S','Displayschutz','Damit der Bildschirm keine Kratzer bekommt.','',10,'Switch 2 Schutzglas','X']]},
+{id:'xbox-series-s',n:'Xbox Series S',c:'Konsolen',k:'xbox microsoft konsole',price:300,items:[
+['P','Spiel oder Game Pass','Die Konsole hat kein Laufwerk und kommt ohne Spiel.','',15,'Xbox Game Pass','G'],
+['E','Akku für den Controller','Der Controller läuft mit AA-Batterien, die sind schnell leer.','',25,'Xbox Controller Akku','B'],
+['S','Speichererweiterung','Der interne Speicher ist knapp.','Nur die passende Erweiterungskarte für Series X und S, normale USB-Platten taugen nur zum Lagern.',150,'Xbox Speichererweiterungskarte','M']]},
+{id:'akkuschrauber-solo',n:'Akkuschrauber 18 V (Solo)',c:'Werkzeug',k:'bohrschrauber bosch makita',price:95,items:[
+['P','18-V-Akku','„Solo“ heißt: ohne Akku. Das Gerät ist allein nutzlos.','Nur Akkus aus dem gleichen System der Marke passen. Gleiche Volt-Zahl reicht nicht.',55,'18V Akku 4Ah','A'],
+['P','Passendes Ladegerät','Ist bei Solo-Geräten ebenfalls nicht dabei.','Oft günstiger als Starter-Set aus Akku und Ladegerät.',35,'18V Ladegerät','A'],
+['E','Bit-Set mit Halter','Im Karton steckt meist nur ein Bit oder gar keins.','',15,'Bit Set Torx PH PZ','Z'],
+['S','Holz- und Metallbohrer','Für Löcher statt nur zum Schrauben.','',18,'Bohrer Set Holz Metall','V']]},
+{id:'bohrhammer',n:'Bohrhammer SDS-plus',c:'Werkzeug',k:'bohrmaschine beton',price:150,items:[
+['P','SDS-plus-Bohrer','Normale Bohrer passen nicht in die Aufnahme.','Auf SDS-plus achten, nicht SDS-max.',25,'SDS plus Bohrer Set','V'],
+['E','Staubabsaugung','Beton bohren staubt die ganze Wohnung voll.','',20,'Bohrstaubfänger','Z'],
+['E','Gehörschutz','Bohrhämmer sind sehr laut.','',10,'Gehörschutz','X'],
+['S','Bohrfutter-Adapter','Damit auch normale Rundschaft-Bohrer passen.','',12,'SDS plus Bohrfutter Adapter','K']]},
+{id:'stichsaege',n:'Stichsäge',c:'Werkzeug',k:'säge holz',price:90,items:[
+['E','Sägeblatt-Set','Meist liegt nur ein einziges Blatt bei.','Fast alle Sägen nehmen T-Schaft, prüfe trotzdem die Aufnahme.',15,'Stichsägeblätter T-Schaft Set','V'],
+['S','Schraubzwingen','Das Werkstück muss festliegen.','',15,'Schraubzwingen Set','Z']]},
+{id:'hochdruckreiniger',n:'Hochdruckreiniger',c:'Garten',k:'kärcher terrasse reinigen',price:180,items:[
+['P','Gartenschlauch mit Kupplung','Der Zulaufschlauch zum Wasserhahn fehlt bei vielen Modellen.','Mindestens 10 m und 3/4 Zoll empfohlen, sonst kommt zu wenig Wasser an.',30,'Gartenschlauch 3/4 Zoll Kupplung','K'],
+['E','Flächenreiniger','Für Terrasse und Pflaster deutlich sauberer und ohne Spritzer.','Nur das Zubehör deiner Marke passt an die Pistole.',50,'Flächenreiniger Hochdruckreiniger','Z'],
+['S','Reinigungsmittel','Für Stein und Holz gibt es eigene Mittel.','',12,'Steinreiniger Hochdruckreiniger','V']]},
+{id:'akku-rasenmaeher',n:'Akku-Rasenmäher (Solo)',c:'Garten',k:'rasen mähen garten',price:250,items:[
+['P','Akku','Solo-Version: ohne Akku. Viele Mäher brauchen sogar zwei.','Gleiches Akku-System der Marke nehmen.',80,'Akku Rasenmäher 18V 5Ah','A'],
+['P','Ladegerät','Bei Solo ebenfalls nicht dabei.','',40,'Akku Ladegerät Garten','A'],
+['S','Ersatzmesser','Ein stumpfes Messer reißt das Gras.','Messerlänge in cm passend zur Schnittbreite.',20,'Rasenmäher Ersatzmesser','V']]},
+{id:'gasgrill',n:'Gasgrill',c:'Garten',k:'grill grillen bbq',price:400,items:[
+['P','Gasflasche','Die Flasche ist nie dabei.','5 oder 11 kg, Pfandflasche aus dem Baumarkt oder Tauschflasche.',30,'Gasflasche 5kg','R'],
+['E','Druckminderer und Schlauch','Oft dabei, aber nicht immer. Ohne geht es nicht.','Für Deutschland 50 mbar.',20,'Druckminderer 50 mbar','K'],
+['E','Abdeckhaube','Schützt vor Regen und Rost.','',30,'Grill Abdeckhaube','X'],
+['S','Grillbürste','Für einen sauberen Rost.','',12,'Grillbürste','V']]},
+{id:'saugroboter',n:'Saugroboter mit Absaugstation',c:'Haushalt',k:'staubsauger roboter',price:450,items:[
+['E','Ersatz-Staubbeutel','Der mitgelieferte Beutel ist nach ein paar Wochen voll.','Beutel gibt es nur passend zum genauen Modell.',15,'Saugroboter Staubbeutel','V'],
+['S','Bürsten- und Filter-Set','Seitenbürsten und Filter nutzen sich ab.','',20,'Saugroboter Ersatzteile Set','V'],
+['S','Wischtücher','Nur bei Modellen mit Wischfunktion.','',12,'Saugroboter Wischtücher','V']]},
+{id:'kaffeevollautomat',n:'Kaffeevollautomat',c:'Haushalt',k:'kaffee espresso maschine',price:500,items:[
+['E','Wasserfilter','Schützt die Maschine vor Kalk.','Nur der Filter, der für deine Marke angegeben ist.',15,'Kaffeevollautomat Wasserfilter','V'],
+['S','Entkalker','Die Maschine fordert ihn regelmäßig an.','',12,'Entkalker Kaffeevollautomat','V'],
+['S','Reinigungstabletten','Für die Brühgruppe.','',12,'Reinigungstabletten Kaffeevollautomat','V']]},
+{id:'siebtraeger',n:'Siebträgermaschine',c:'Haushalt',k:'espresso barista',price:400,items:[
+['P','Kaffeemühle','Vorgemahlener Kaffee ist meist zu grob. Ohne gute Mühle wird es nichts.','Die Mühle muss fein genug für Espresso mahlen.',150,'Espressomühle','Z'],
+['E','Tamper','Der mitgelieferte ist oft aus Plastik und passt nicht genau.','Durchmesser des Siebs messen, z. B. 51 oder 58 mm.',20,'Tamper 58mm','Z'],
+['E','Milchkännchen','Für Cappuccino und Latte.','',12,'Milchkännchen','Z'],
+['S','Feinwaage','Damit jeder Espresso gleich schmeckt.','',15,'Kaffeewaage','Z']]},
+{id:'heissluftfritteuse',n:'Heißluftfritteuse',c:'Haushalt',k:'airfryer fritteuse',price:120,items:[
+['E','Backpapier-Einlagen','Spart das Schrubben des Korbs.','Größe des Korbs messen.',8,'Airfryer Backpapier','V'],
+['S','Silikonform','Für Kuchen und Aufläufe im Korb.','',10,'Airfryer Silikonform','Z']]},
+{id:'smarte-lampen',n:'Smarte Lampen-Set',c:'Haushalt',k:'hue licht smart home',price:120,items:[
+['E','Bridge','Ohne Bridge laufen viele Lampen nur eingeschränkt über Bluetooth.','Für Steuerung von unterwegs und viele Lampen nötig.',60,'Hue Bridge','K'],
+['E','Funk-Schalter','Sonst geht das Licht nur noch per App.','',25,'Hue Dimmschalter','Z']]},
+{id:'rc-auto',n:'Ferngesteuertes Auto',c:'Spielzeug',k:'rc auto kinder',price:40,items:[
+['P','AA-Batterien für die Fernbedienung','Steht meist klein auf dem Karton: „Batterien nicht enthalten“.','Zähl auf dem Karton nach, oft sind es 2 oder 4.',8,'AA Batterien','B'],
+['E','Zweiter Fahrakku','Ein Akku hält oft nur 10 bis 20 Minuten.','Spannung und Stecker müssen zum Auto passen.',15,'RC Auto Akku','A'],
+['S','Akku-Batterien mit Ladegerät','Spart auf Dauer viel Geld.','',25,'AA Akku Ladegerät','B']]},
+{id:'lego-technic',n:'LEGO Technic mit Motor',c:'Spielzeug',k:'lego bauen kinder',price:200,items:[
+['P','AA-Batterien','Der Batteriekasten ist leer im Karton.','Meist 6 Stück, steht auf der Packung.',8,'AA Batterien 8er','B'],
+['E','Akku-Batterien','Motoren verbrauchen viel Strom.','',25,'AA Akku Ladegerät','B']]},
+{id:'walkie-talkie',n:'Walkie-Talkies für Kinder',c:'Spielzeug',k:'funkgerät kinder',price:30,items:[
+['P','AAA-Batterien','Pro Gerät meist 3 Stück, also 6 insgesamt.','Auf AAA achten, nicht AA.',7,'AAA Batterien','B']]},
+{id:'toniebox',n:'Toniebox Starterset',c:'Spielzeug',k:'hörbox kinder tonie',price:100,items:[
+['P','WLAN beim ersten Start','Die Box muss einmal ins WLAN, sonst spielt sie nichts.','Bei Oma ohne WLAN vorher zu Hause einrichten.',0,'','R'],
+['E','Weitere Figuren','Nur eine Figur ist dabei, die ist schnell durchgehört.','',17,'Tonie Figur','Z'],
+['S','Kopfhörer für Kinder','Für Autofahrten.','Lautstärke begrenzt auf 85 dB.',20,'Kinderkopfhörer','Z']]},
+{id:'e-gitarre',n:'E-Gitarre',c:'Hobby',k:'gitarre musik',price:250,items:[
+['P','Verstärker','Eine E-Gitarre ist ohne Verstärker kaum hörbar.','Zum Üben reicht ein kleiner 10- bis 20-Watt-Amp.',80,'Gitarrenverstärker 20W','Z'],
+['P','Klinkenkabel','Verbindet Gitarre und Verstärker.','6,3-mm-Klinke, 3 m reichen.',12,'Gitarrenkabel 3m','K'],
+['E','Stimmgerät','Ohne Stimmen klingt alles schief.','',12,'Clip Stimmgerät','Z'],
+['S','Plektren und Ersatzsaiten','Saiten reißen, Plektren verschwinden.','',12,'E-Gitarre Saiten','V']]},
+{id:'digitalpiano',n:'Digitalpiano',c:'Hobby',k:'klavier keyboard',price:450,items:[
+['E','Klavierbank','Die richtige Höhe ist wichtig für die Haltung.','',50,'Klavierbank höhenverstellbar','Z'],
+['E','Kopfhörer','Damit die Nachbarn ruhig schlafen.','Oft große 6,3-mm-Klinke, Adapter prüfen.',40,'Kopfhörer Klavier','K'],
+['E','Ständer','Bei vielen Modellen nicht dabei.','Nur der Ständer, der zu deinem Modell passt.',60,'Digitalpiano Ständer','Z']]},
+{id:'aquarium-60',n:'Aquarium-Komplettset 60 Liter',c:'Hobby',k:'aquarium fische',price:120,items:[
+['P','Bodengrund','„Komplettset“ heißt oft nur Becken, Licht und Filter.','Für Pflanzen Nährboden unter den Kies.',20,'Aquarium Bodengrund Kies','V'],
+['P','Wasseraufbereiter','Macht Leitungswasser fischtauglich.','',9,'Aquarium Wasseraufbereiter','V'],
+['P','Wassertest-Set','Damit du weißt, wann Fische einziehen dürfen.','Tropftests sind genauer als Streifen.',25,'Aquarium Wassertest','Z'],
+['E','Heizstab','Bei vielen Sets nicht dabei, tropische Fische brauchen ihn.','Etwa 1 Watt pro Liter als Richtwert.',18,'Aquarium Heizstab 50W','Z'],
+['S','Futter und Pflegemittel','Kommt dazu, sobald Fische einziehen.','',10,'Fischfutter','V']]},
+{id:'teleskop',n:'Teleskop für Einsteiger',c:'Hobby',k:'sterne astronomie mond',price:250,items:[
+['E','Mondfilter','Der Vollmond blendet im Teleskop richtig.','Steckgröße meist 1,25 Zoll.',12,'Mondfilter 1,25 Zoll','Z'],
+['E','Batterie für den Sucher','Der Rotpunktsucher braucht eine Knopfzelle, die oft fehlt.','Meist CR2032.',5,'CR2032 Knopfzelle','B'],
+['S','Weiteres Okular','Für mehr Vergrößerung.','',30,'Okular 1,25 Zoll','Z']]},
+{id:'naehmaschine',n:'Nähmaschine',c:'Hobby',k:'nähen stoff',price:200,items:[
+['E','Ersatznadeln','Nadeln brechen, und dicker Stoff braucht dickere.','Fast alle Haushaltsmaschinen nehmen System 130/705 H.',8,'Nähmaschinennadeln 130/705','V'],
+['E','Stoffschere','Mit Papierschere schneidet es sich schlecht.','Nur für Stoff benutzen, sonst wird sie stumpf.',20,'Stoffschere','Z'],
+['S','Garn-Set','Das Probegarn reicht nicht weit.','',15,'Nähgarn Set','V']]},
+{id:'angel-set',n:'Angel-Komplettset',c:'Outdoor',k:'angeln fischen',price:80,items:[
+['P','Fischereischein und Erlaubnisschein','Ohne Schein darfst du in Deutschland fast nirgends angeln.','Die Prüfung ist je nach Bundesland unterschiedlich.',0,'','R'],
+['E','Kescher','Zum sicheren Landen des Fangs.','',25,'Angel Kescher','Z'],
+['S','Haken und Vorfächer','Verbrauchen sich schnell.','',10,'Angelhaken Set','V']]},
+{id:'zelt',n:'Camping-Zelt',c:'Outdoor',k:'camping zelten',price:150,items:[
+['E','Stabile Heringe','Die beigelegten biegen sich auf hartem Boden.','',15,'Zeltheringe Stahl','Z'],
+['E','Zeltunterlage','Schützt den Boden vor Steinen und Nässe.','Etwas kleiner als der Zeltboden wählen.',20,'Zelt Footprint','X'],
+['S','Isomatte','Ohne liegt man kalt und hart.','',35,'Isomatte','Z']]},
+{id:'e-bike',n:'E-Bike',c:'Auto & Rad',k:'fahrrad pedelec',price:2500,items:[
+['P','Gutes Schloss','Ein E-Bike ohne gutes Schloss ist schnell weg.','Bügel- oder Faltschloss, viele Versicherer verlangen eine Mindestklasse.',70,'Fahrradschloss Bügelschloss','X'],
+['E','Helm','Bei 25 km/h nicht vorgeschrieben, aber dringend empfohlen.','',60,'Fahrradhelm','X'],
+['E','Versicherung','Viele Hausrat-Policies decken E-Bikes nur eingeschränkt.','',0,'','R'],
+['S','Ersatzschlauch','Passend zur Reifengröße.','Größe steht auf dem Reifen, z. B. 28 x 1,5.',8,'Fahrradschlauch 28 Zoll','V']]},
+{id:'dashcam',n:'Dashcam',c:'Auto & Rad',k:'auto kamera unfall',price:100,items:[
+['P','microSD-Karte','Ohne Karte zeichnet nichts auf.','Eine High-Endurance-Karte nehmen, normale Karten gehen durch Dauerschreiben kaputt.',20,'microSD High Endurance 128GB','M'],
+['E','Festeinbau-Kabel','Für die Parküberwachung ohne Zigarettenanzünder.','',20,'Dashcam Hardwire Kit','K']]},
+{id:'dachbox',n:'Dachbox',c:'Auto & Rad',k:'auto urlaub gepäck',price:350,items:[
+['P','Dachträger','Die Box braucht Querträger. Ohne geht nichts.','Träger müssen genau zu deinem Auto passen, Fahrzeugliste prüfen.',150,'Dachträger','K'],
+['S','Taschen für die Dachbox','Packt sich ordentlicher.','',40,'Dachbox Taschen','Z']]},
+{id:'zahnbuerste',n:'Elektrische Zahnbürste',c:'Haushalt',k:'zahnpflege oral-b',price:70,items:[
+['S','Aufsteckbürsten','Alle drei Monate fällig.','Nur Bürsten passend zur Marke.',20,'Aufsteckbürsten','V'],
+['S','Reise-Etui','Für den Urlaub.','',10,'Zahnbürste Reiseetui','X']]},
+{id:'pixel-9',n:'Google Pixel 9',c:'Technik',k:'handy smartphone google android',price:800,items:[
+['P','USB-C-Netzteil ab 27 W','Im Karton ist nur ein USB-C-Kabel, kein Stecker.','Für volles Schnellladen ein Netzteil mit USB-C Power Delivery nehmen.',20,'USB-C Netzteil 30W PD','S'],
+['E','Hülle','Schützt Rückseite und Kamerabalken.','Nur Hüllen für genau Pixel 9, das Pro-Modell ist größer.',15,'Pixel 9 Hülle','X'],
+['E','Panzerglas','Schützt das Display vor Kratzern.','',12,'Pixel 9 Panzerglas','X']]},
+{id:'ipad',n:'iPad (aktuelles Basismodell)',c:'Technik',k:'tablet apple',price:400,items:[
+['E','Apple Pencil','Zum Zeichnen und Schreiben, nicht im Karton.','Nicht jeder Pencil passt zu jedem iPad. Auf der Apple-Seite die Liste für dein Modell prüfen.',90,'Apple Pencil USB-C','Z'],
+['E','Hülle mit Ständer','Schützt das Display und stellt das iPad auf.','Hüllen sind modellgenau, Generation beachten.',25,'iPad Hülle','X'],
+['S','Schutzfolie mit Papier-Gefühl','Für alle, die viel zeichnen.','',15,'iPad Paperlike Folie','X']]},
+{id:'apple-watch',n:'Apple Watch',c:'Technik',k:'uhr smartwatch apple',price:450,items:[
+['P','USB-C-Netzteil','Nur das Ladekabel liegt bei, kein Stecker.','Ein Netzteil mit 20 W reicht auch für Schnellladen.',20,'USB-C Netzteil 20W','S'],
+['E','Displayschutz','Die Uhr stößt ständig irgendwo an.','Auf die Gehäusegröße in mm achten, z. B. 42 oder 46 mm.',12,'Apple Watch Schutzglas','X'],
+['S','Zweites Armband','Für Sport oder Büro.','Armbänder passen nach Gehäusegröße, nicht nach Modell.',20,'Apple Watch Armband','Z']]},
+{id:'airpods-pro',n:'AirPods Pro',c:'Technik',k:'kopfhörer in-ear apple earbuds',price:250,items:[
+['E','USB-C-Netzteil','Nur ein Kabel liegt bei.','Ein kleines 5- bis 20-W-Netzteil reicht.',15,'USB-C Netzteil','S'],
+['E','Schutzhülle fürs Case','Das glänzende Case verkratzt schnell.','',12,'AirPods Pro Hülle','X'],
+['S','Ersatz-Ohrstöpsel','Die Silikonaufsätze nutzen sich ab oder gehen verloren.','',15,'AirPods Pro Ohrstöpsel Ersatz','V']]},
+{id:'sony-kopfhoerer',n:'Sony WH-1000XM5',c:'Technik',k:'kopfhörer noise cancelling bluetooth',price:330,items:[
+['E','USB-C-Netzteil','Im Karton ist nur ein Ladekabel.','',15,'USB-C Netzteil','S'],
+['S','Ersatz-Ohrpolster','Polster werden nach ein bis zwei Jahren rissig.','Nur Polster für genau dieses Modell, die Vorgänger passen nicht.',25,'WH-1000XM5 Ohrpolster','V']]},
+{id:'steam-deck',n:'Steam Deck OLED',c:'Konsolen',k:'handheld valve pc gaming',price:570,items:[
+['E','microSD-Karte','Mehr Platz für Spiele, sonst ist der Speicher schnell voll.','Eine schnelle Karte mit A2 nehmen, sonst laden Spiele langsam.',30,'microSD 512GB A2','M'],
+['E','Docking-Station','Zum Spielen am Fernseher mit Maus und Tastatur.','',80,'Steam Deck Dock','K'],
+['S','Displayschutz','Gegen Kratzer in der Tasche.','',12,'Steam Deck OLED Schutzglas','X']]},
+{id:'meta-quest-3',n:'Meta Quest 3',c:'Konsolen',k:'vr brille virtual reality',price:550,items:[
+['P','Meta-Konto','Ohne Konto und Handy-App startet die Brille nicht.','',0,'','R'],
+['E','Bequemeres Kopfband','Das Stoffband drückt bei langen Runden.','Nur Bänder, die für Quest 3 gemacht sind.',50,'Quest 3 Kopfband','Z'],
+['E','Linsenschutz','Sonnenlicht auf den Linsen kann das Display dauerhaft beschädigen.','Brille nie offen in die Sonne legen.',12,'Quest 3 Linsenschutz','X'],
+['S','Tragetasche','Für Transport ohne Kratzer.','',30,'Quest 3 Tasche','X']]},
+{id:'ps5-slim-digital',n:'PS5 Slim Digital Edition',c:'Konsolen',k:'playstation sony konsole',price:450,items:[
+['P','Mindestens ein Spiel','Kein Spiel im Karton, und Discs gehen ohne Laufwerk nicht.','',70,'PS5 Spiel','G'],
+['E','Laufwerk für Discs','Die Digital Edition hat kein Laufwerk.','Es gibt ein eigenes Laufwerk von Sony zum Anstecken.',100,'PS5 Laufwerk','K'],
+['E','Vertikaler Standfuß','Im Karton sind nur Füße zum Hinlegen.','',30,'PS5 Standfuß vertikal','Z']]},
+{id:'xbox-series-x',n:'Xbox Series X',c:'Konsolen',k:'xbox microsoft konsole',price:550,items:[
+['P','Spiel oder Game Pass','Kein Spiel im Karton.','',15,'Xbox Game Pass','G'],
+['E','Akku für den Controller','Der Controller läuft mit AA-Batterien.','',25,'Xbox Controller Akku','B'],
+['S','Speichererweiterung','1 TB ist mit großen Spielen schnell voll.','Nur die passende Erweiterungskarte für Series X und S.',150,'Xbox Speichererweiterungskarte','M']]},
+{id:'ps5-ssd',n:'M.2-SSD für die PS5',c:'Konsolen',k:'speicher erweiterung playstation',price:120,items:[
+['P','Kühlkörper','Sony schreibt eine Kühlung für die Zusatz-SSD vor.','Am einfachsten eine SSD mit fertigem PS5-Kühlkörper kaufen. Zu hohe Kühler passen nicht in den Schacht.',15,'PS5 SSD Kühlkörper','Z'],
+['E','Kleiner Kreuzschlitz-Schraubendreher','Für die Abdeckung des Schachts.','',8,'Feinmechaniker Schraubendreher','Z']]},
+{id:'lenkrad',n:'Gaming-Lenkrad',c:'Konsolen',k:'racing lenkrad pedale logitech',price:300,items:[
+['E','Schaltknüppel','Bei vielen Lenkrädern nur extra erhältlich.','Muss zur Marke des Lenkrads passen.',60,'Lenkrad Schaltknüppel','Z'],
+['E','Lenkrad-Ständer','Am Schreibtisch rutscht es schnell weg.','',90,'Lenkrad Ständer','Z']]},
+{id:'osmo-pocket-3',n:'DJI Osmo Pocket 3',c:'Technik',k:'gimbal kamera vlog',price:500,items:[
+['P','microSD-Karte','Ohne Karte nimmt die Kamera nichts auf.','Für 4K-Video V30 oder schneller.',20,'microSD 128GB V30','M'],
+['E','Weitwinkel-Vorsatz','Für Vlogs mit mehr Bild.','',35,'Osmo Pocket 3 Weitwinkel','Z'],
+['S','ND-Filter','Für ruhigere Videos bei Sonne.','',35,'Osmo Pocket 3 ND Filter','Z']]},
+{id:'insta360-x4',n:'Insta360 X4',c:'Technik',k:'360 grad kamera actioncam',price:476,items:[
+['P','microSD-Karte','Im Standard-Paket ist keine Karte dabei.','Der Hersteller nennt mindestens V30 und UHS-I.',25,'microSD 256GB V30','M'],
+['E','Unsichtbarer Selfie-Stick','Der Stick verschwindet im 360-Bild und ist nicht dabei.','Nur der Original-Stick wird wirklich unsichtbar.',30,'Insta360 Unsichtbarer Selfie Stick','Z'],
+['S','Ersatz-Linsenschutz','Die gewölbten Linsen verkratzen leicht.','',30,'Insta360 X4 Linsenschutz','X']]},
+{id:'sony-a6400',n:'Sony Alpha 6400',c:'Technik',k:'kamera systemkamera spiegellos',price:900,items:[
+['P','SD-Karte','Keine Karte im Karton.','Für 4K-Video U3 oder V30.',25,'SD Karte 128GB V30','M'],
+['E','Ersatzakku','Der kleine Akku ist schnell leer.','Typ NP-FW50.',30,'NP-FW50 Akku','A'],
+['E','Externes Ladegerät','Der Akku lädt sonst nur in der Kamera.','',25,'NP-FW50 Ladegerät','A']]},
+{id:'instax-mini',n:'Instax Mini Sofortbildkamera',c:'Technik',k:'sofortbild polaroid fujifilm',price:80,items:[
+['P','Instax Mini Film','Ohne Film kein einziges Foto, und der ist meist nicht dabei.','Nur „Instax Mini“ passt, nicht „Wide“ oder „Square“.',18,'Instax Mini Film','V'],
+['E','Fotoalbum','Für die kleinen Bilder.','',12,'Instax Mini Album','Z']]},
+{id:'polaroid-now',n:'Polaroid Now',c:'Technik',k:'sofortbild kamera',price:120,items:[
+['P','Polaroid-Film','Ohne Film geht nichts.','Die Now nimmt i-Type und 600er Film, keinen SX-70-Film.',20,'Polaroid i-Type Film','V']]},
+{id:'ring-klingel',n:'Video-Türklingel mit Akku',c:'Technik',k:'ring klingel smart home kamera',price:100,items:[
+['P','Abo für Aufnahmen','Ohne Abo siehst du oft nur live, aber keine gespeicherten Videos.','',0,'','R'],
+['E','Zweiter Akku','Zum Tauschen, während der andere lädt.','Nur den Akku für dein Modell.',30,'Ring Akku','A'],
+['S','Gong für drinnen','Damit du das Klingeln auch ohne Handy hörst.','',30,'Ring Chime','Z']]},
+{id:'wlan-kamera',n:'WLAN-Überwachungskamera',c:'Technik',k:'kamera sicherheit smart home',price:60,items:[
+['P','microSD-Karte oder Cloud-Abo','Irgendwo müssen die Aufnahmen hin.','Eine High-Endurance-Karte hält Daueraufnahme aus.',15,'microSD High Endurance 64GB','M'],
+['S','Wetterschutz-Gehäuse','Für den Einsatz draußen.','',15,'Kamera Wetterschutz','X']]},
+{id:'fernseher-65',n:'Fernseher 65 Zoll',c:'Technik',k:'tv oled smart tv',price:900,items:[
+['E','Wandhalterung','Liegt fast nie bei.','Lochabstand (VESA) und Gewicht des Fernsehers prüfen.',40,'TV Wandhalterung 65 Zoll','Z'],
+['E','HDMI-2.1-Kabel','Für 120 Hz mit PS5 oder Xbox.','Auf „Ultra High Speed“ achten.',15,'HDMI 2.1 Kabel','K'],
+['S','Soundbar','Flache Fernseher klingen oft dünn.','',200,'Soundbar','Z']]},
+{id:'monitor-27',n:'Monitor 27 Zoll',c:'Technik',k:'bildschirm pc gaming',price:250,items:[
+['E','Monitorarm','Mehr Platz auf dem Tisch, bessere Höhe.','VESA-Lochabstand und Gewicht prüfen.',40,'Monitorarm','Z'],
+['E','DisplayPort-Kabel','Liegt nicht immer bei, für hohe Bildraten nötig.','',12,'DisplayPort Kabel 1.4','K']]},
+{id:'grafikkarte',n:'Grafikkarte (Oberklasse)',c:'Technik',k:'gpu pc gaming nvidia amd',price:700,items:[
+['P','Starkes Netzteil','Ein altes Netzteil schafft die Karte oft nicht.','Herstellerangabe zur Mindest-Wattzahl prüfen und passende Stromstecker beachten.',120,'PC Netzteil 850W','S'],
+['S','Grafikkarten-Stütze','Schwere Karten hängen sonst durch.','',12,'GPU Stütze','Z']]},
+{id:'plattenspieler',n:'Plattenspieler',c:'Technik',k:'vinyl schallplatte',price:250,items:[
+['P','Lautsprecher oder Verstärker','Viele Plattenspieler haben keine eigenen Boxen.','Ohne eingebauten Phono-Vorverstärker brauchst du einen Verstärker mit Phono-Eingang.',150,'Aktivlautsprecher Plattenspieler','Z'],
+['E','Plattenbürste','Staub knistert und schadet der Nadel.','',12,'Schallplatten Bürste','V'],
+['S','Ersatznadel','Nutzt sich nach einigen hundert Stunden ab.','Nur die Nadel für deinen Tonabnehmer.',30,'Ersatznadel Tonabnehmer','V']]},
+{id:'usb-mikrofon',n:'USB-Mikrofon',c:'Technik',k:'streaming podcast mikrofon',price:120,items:[
+['E','Mikrofonarm','Der Tischständer überträgt jedes Tippen.','',30,'Mikrofonarm','Z'],
+['E','Popschutz','Gegen Plopp-Laute.','',12,'Popschutz Mikrofon','Z']]},
+{id:'webcam',n:'Webcam 4K',c:'Technik',k:'kamera streaming videocall',price:120,items:[
+['E','Ringlicht','Gute Kamera, aber im Dunkeln trotzdem ein schlechtes Bild.','',30,'Ringlicht','Z'],
+['S','Abdeckung','Für Privatsphäre, wenn die Kamera aus ist.','',6,'Webcam Abdeckung','X']]},
+{id:'e-scooter',n:'E-Scooter',c:'Auto & Rad',k:'roller elektro',price:500,items:[
+['P','Versicherungskennzeichen','In Deutschland Pflicht, ohne darfst du nicht auf die Straße.','Gilt immer bis Ende Februar und muss jedes Jahr neu gekauft werden.',0,'','R'],
+['E','Schloss','E-Scooter werden oft geklaut.','',40,'E-Scooter Schloss','X'],
+['E','Helm','Nicht Pflicht, aber dringend empfohlen.','',50,'Helm E-Scooter','X']]},
+{id:'thermostate',n:'Smarte Heizkörperthermostate',c:'Technik',k:'heizung smart home tado',price:150,items:[
+['E','Ventiladapter','Nicht jedes Ventil passt ohne Adapter.','Hersteller des Ventils ablesen und Adapterliste prüfen.',10,'Heizkörper Ventiladapter','K'],
+['E','Bridge oder Hub','Bei vielen Systemen nötig für Handy-Steuerung von unterwegs.','',60,'Thermostat Bridge','K'],
+['S','Batterien','Halten meist ein bis zwei Jahre.','',6,'AA Batterien','B']]},
+{id:'laserdrucker',n:'Laserdrucker',c:'Technik',k:'drucker schwarzweiß',price:150,items:[
+['E','USB-Kabel','Fehlt oft, hilft wenn WLAN zickt.','',7,'USB Druckerkabel','K'],
+['S','Ersatztoner','Der Starttoner reicht oft nur für wenige hundert Seiten.','Nur die Tonernummer für dein Modell.',50,'Toner','V']]},
+{id:'android-tablet',n:'Android-Tablet',c:'Technik',k:'tablet samsung galaxy tab',price:300,items:[
+['E','USB-C-Netzteil','Bei vielen Tablets nur Kabel im Karton.','',20,'USB-C Netzteil 25W','S'],
+['E','Hülle','Schützt das Display.','Modellgenau kaufen.',20,'Tablet Hülle','X'],
+['S','microSD-Karte','Mehr Platz für Filme und Fotos.','Nur wenn dein Tablet einen Kartenslot hat.',15,'microSD 128GB','M']]},
+{id:'makita-ddf484z',n:'Makita Akku-Bohrschrauber DDF484Z',c:'Werkzeug',k:'makita 18v lxt bohrschrauber',price:110,items:[
+['P','Makita 18-V-Akku','Das „Z“ im Namen heißt: ohne Akku und Ladegerät.','Nur Makita LXT 18 V passt.',60,'Makita BL1850B','A'],
+['P','Makita Ladegerät','Ebenfalls nicht dabei.','',45,'Makita DC18RC','A'],
+['E','Bit-Set','Für die ersten Schrauben.','',15,'Bit Set','Z']]},
+{id:'bosch-gsr-18v-55',n:'Bosch Professional GSR 18V-55 (Solo)',c:'Werkzeug',k:'bosch blau bohrschrauber',price:120,items:[
+['P','Bosch Professional 18-V-Akku','Solo-Version ohne Akku.','Bosch Blau und Bosch Grün sind unterschiedliche Akku-Systeme.',70,'Bosch Professional 18V Akku','A'],
+['P','Bosch Ladegerät','Ebenfalls nicht dabei.','',45,'Bosch GAL 18V Ladegerät','A'],
+['S','L-Boxx','Ordentlicher Koffer für Gerät und Akkus.','',35,'Bosch L-Boxx','Z']]},
+{id:'einhell-solo',n:'Einhell Akku-Bohrschrauber (Solo)',c:'Werkzeug',k:'einhell power x-change',price:60,items:[
+['P','Power X-Change Akku','Ohne Akku läuft nichts.','Passt zu allen Einhell-Geräten mit Power X-Change.',40,'Einhell Power X-Change Akku','A'],
+['P','Ladegerät','Nicht dabei.','',25,'Einhell Power X-Change Ladegerät','A']]},
+{id:'ryobi-solo',n:'Ryobi ONE+ Schlagbohrschrauber (Solo)',c:'Werkzeug',k:'ryobi one plus 18v',price:80,items:[
+['P','Ryobi ONE+ Akku','Ohne Akku nutzlos.','Nur Ryobi ONE+ 18 V passt.',50,'Ryobi ONE+ Akku','A'],
+['P','Ladegerät','Nicht dabei.','',30,'Ryobi ONE+ Ladegerät','A']]},
+{id:'winkelschleifer',n:'Akku-Winkelschleifer (Solo)',c:'Werkzeug',k:'flex trennschleifer',price:100,items:[
+['P','Akku und Ladegerät','Solo heißt ohne beides.','Gleiches Akku-System der Marke.',90,'18V Akku Ladegerät Set','A'],
+['P','Trenn- und Schruppscheiben','Meist ist keine Scheibe dabei.','Durchmesser prüfen, meist 125 mm.',15,'Trennscheiben 125mm','V'],
+['E','Schutzbrille und Handschuhe','Funkenflug und scharfe Kanten.','',15,'Schutzbrille Arbeitshandschuhe','X']]},
+{id:'schlagschrauber',n:'Akku-Schlagschrauber 1/2 Zoll (Solo)',c:'Werkzeug',k:'radwechsel schlagschrauber',price:150,items:[
+['P','Akku und Ladegerät','Solo-Version.','',90,'18V Akku 5Ah Ladegerät','A'],
+['P','Schlagnüsse','Normale Nüsse können unter Schlag brechen.','Auf „Kraftnuss“ oder „Schlagnuss“ achten, Aufnahme 1/2 Zoll.',30,'Schlagnüsse 1/2 Zoll','Z']]},
+{id:'multitool',n:'Oszillierendes Multitool',c:'Werkzeug',k:'multifunktionswerkzeug',price:100,items:[
+['E','Sägeblätter-Set','Meist nur ein oder zwei Blätter dabei.','Aufnahme prüfen, z. B. Starlock oder Universal.',25,'Multitool Sägeblätter Starlock','V'],
+['S','Schleifpapier dreieckig','Für Ecken.','',10,'Multitool Schleifpapier','V']]},
+{id:'exzenterschleifer',n:'Exzenterschleifer',c:'Werkzeug',k:'schleifer holz',price:90,items:[
+['P','Schleifpapier','Meist nur ein Probeblatt dabei.','Durchmesser und Lochbild müssen passen, z. B. 125 mm mit 8 Löchern.',15,'Schleifscheiben 125mm 8 Loch','V'],
+['E','Absaugadapter','Für sauberes Arbeiten am Staubsauger.','',12,'Absaugadapter','K']]},
+{id:'handkreissaege',n:'Handkreissäge',c:'Werkzeug',k:'säge holz platten',price:150,items:[
+['E','Führungsschiene','Für gerade Schnitte bei langen Platten.','Nur die Schiene, die zu deiner Säge passt.',60,'Führungsschiene Handkreissäge','Z'],
+['S','Zweites Sägeblatt','Für feine Schnitte oder andere Materialien.','Durchmesser und Bohrung prüfen.',30,'Kreissägeblatt','V']]},
+{id:'kappsaege',n:'Kapp- und Gehrungssäge',c:'Werkzeug',k:'säge leisten',price:250,items:[
+['E','Untergestell','Am Boden arbeitet es sich schlecht.','',80,'Kappsäge Untergestell','Z'],
+['E','Absaugung','Kappsägen stauben stark.','',80,'Werkstattsauger','Z']]},
+{id:'kompressor',n:'Kompressor',c:'Werkzeug',k:'druckluft reifen',price:200,items:[
+['P','Druckluftschlauch','Oft nicht dabei.','Auf das Kupplungssystem achten, Euro und Orion passen nicht zusammen.',25,'Druckluftschlauch','K'],
+['E','Reifenfüller und Blaspistole','Die beliebtesten Werkzeuge zum Start.','',25,'Druckluft Zubehör Set','Z']]},
+{id:'schweissgeraet',n:'Inverter-Schweißgerät',c:'Werkzeug',k:'schweißen elektrode',price:150,items:[
+['P','Automatik-Schweißhelm','Ohne Schutz schädigt der Lichtbogen die Augen.','',40,'Automatik Schweißhelm','X'],
+['P','Elektroden','Meist nur wenige zum Testen dabei.','Durchmesser zum Gerät und Material passend wählen.',20,'Schweißelektroden 2,5mm','V'],
+['E','Schweißhandschuhe','Schutz vor Hitze und Spritzern.','',15,'Schweißhandschuhe','X']]},
+{id:'loetstation',n:'Lötstation',c:'Werkzeug',k:'löten elektronik',price:80,items:[
+['P','Lötzinn','Ohne Lötzinn kein Löten.','Für Elektronik dünnes Lötzinn mit Flussmittelkern.',10,'Lötzinn 0,8mm','V'],
+['E','Entlötlitze','Zum Korrigieren von Fehlern.','',6,'Entlötlitze','V'],
+['S','Ersatzspitzen','Spitzen verschleißen.','Nur Spitzen für dein Lötkolben-Modell.',15,'Lötspitzen','V']]},
+{id:'kreuzlinienlaser',n:'Kreuzlinienlaser',c:'Werkzeug',k:'laser nivellieren',price:80,items:[
+['E','Stativ','Ohne Stativ fehlt die richtige Höhe.','Gewinde meist 1/4 Zoll.',30,'Laser Stativ','Z'],
+['S','Batterien oder Akku','Oft fehlen sie oder sind schnell leer.','',8,'AA Batterien','B']]},
+{id:'heissklebepistole',n:'Heißklebepistole',c:'Werkzeug',k:'basteln kleben',price:25,items:[
+['P','Klebesticks','Meist nur wenige dabei.','Durchmesser muss passen, meist 7 oder 11 mm.',8,'Heißklebesticks 11mm','V']]},
+{id:'nass-trockensauger',n:'Nass-Trockensauger',c:'Werkzeug',k:'werkstattsauger staubsauger',price:120,items:[
+['E','Filtersäcke','Ohne Beutel setzt sich der Filter schnell zu.','Nur Säcke für dein Modell.',15,'Filtersäcke Nass-Trockensauger','V'],
+['E','Adapter für Elektrowerkzeuge','Zum Absaugen direkt an Säge oder Schleifer.','',12,'Saugschlauch Adapter','K']]},
+{id:'akku-kettensaege',n:'Akku-Kettensäge (Solo)',c:'Garten',k:'kettensäge holz baum',price:150,items:[
+['P','Akku und Ladegerät','Solo heißt ohne beides.','Gleiches Akku-System der Marke.',100,'Akku Kettensäge Akku Ladegerät','A'],
+['P','Kettenöl','Ohne Öl läuft die Kette trocken und geht kaputt.','Bio-Kettenöl ist besser für den Garten.',10,'Bio Kettenöl','V'],
+['E','Schnittschutzhose','Schützt bei einem Abrutscher.','',70,'Schnittschutzhose','X']]},
+{id:'benzin-kettensaege',n:'Benzin-Kettensäge',c:'Garten',k:'motorsäge holz',price:250,items:[
+['P','Sonderkraftstoff oder Zweitaktöl','Viele Sägen laufen mit Mischung, die nicht dabei ist.','Mischverhältnis aus der Anleitung nehmen, meist 1:50.',20,'Sonderkraftstoff 2-Takt','V'],
+['P','Kettenöl','Ohne Öl läuft die Kette trocken.','',10,'Bio Kettenöl','V'],
+['E','Schnittschutzhose und Helm','Wichtigster Schutz bei Motorsägen.','',120,'Forsthelm Schnittschutzhose','X']]},
+{id:'rasentrimmer',n:'Akku-Rasentrimmer (Solo)',c:'Garten',k:'trimmer rasenkanten',price:80,items:[
+['P','Akku und Ladegerät','Solo-Version.','',70,'Akku Rasentrimmer Akku','A'],
+['S','Ersatzfaden','Der Faden ist schnell verbraucht.','Fadenstärke aus der Anleitung, z. B. 1,6 mm.',8,'Trimmerfaden 1,6mm','V']]},
+{id:'heckenschere',n:'Akku-Heckenschere (Solo)',c:'Garten',k:'hecke schneiden',price:90,items:[
+['P','Akku und Ladegerät','Solo-Version.','',70,'Akku Heckenschere Akku','A'],
+['S','Harzlöser-Spray','Hält die Messer sauber und gängig.','',8,'Heckenschere Pflegespray','V']]},
+{id:'laubblaeser',n:'Akku-Laubbläser (Solo)',c:'Garten',k:'laub bläser',price:80,items:[
+['P','Akku und Ladegerät','Solo-Version.','Laubbläser brauchen viel Strom, lieber einen großen Akku.',90,'Akku 5Ah Ladegerät','A'],
+['S','Laubsäcke','Für das, was zusammengeblasen wurde.','',12,'Laubsäcke','V']]},
+{id:'maehroboter',n:'Mähroboter',c:'Garten',k:'rasenroboter mähen',price:600,items:[
+['E','Garage','Schützt vor Regen und Sonne.','',60,'Mähroboter Garage','X'],
+['E','Ersatzklingen','Stumpfe Klingen reißen das Gras.','Nur Klingen für deinen Hersteller.',15,'Mähroboter Ersatzklingen','V'],
+['S','Zusätzlicher Begrenzungsdraht','Bei großen Gärten reicht der beigelegte Draht oft nicht.','Nur bei Modellen mit Draht, neuere fahren per GPS.',25,'Begrenzungsdraht Mähroboter','K']]},
+{id:'mini-drohne',n:'Mini-Drohne für Kinder',c:'Spielzeug',k:'quadrocopter drohne kinder rc',price:40,items:[
+['P','AA- oder AAA-Batterien für die Fernbedienung','Die Fernbedienung braucht meist eigene Batterien, die fehlen oft.','Typ und Anzahl stehen auf dem Karton.',6,'AAA Batterien','B'],
+['E','Ersatzakkus','Ein Akku hält oft nur 5 bis 8 Minuten.','Nur Akkus für genau dieses Modell, die Stecker sind verschieden.',15,'Mini Drohne Ersatzakku','A'],
+['E','Ersatzpropeller','Die gehen beim Üben schnell kaputt.','',6,'Mini Drohne Propeller','V']]},
+{id:'rc-boot',n:'Ferngesteuertes Boot',c:'Spielzeug',k:'rc boot speedboot',price:45,items:[
+['P','Batterien für die Fernbedienung','Meist nicht dabei.','Steht klein auf der Packung.',6,'AA Batterien','B'],
+['E','Zweiter Akku','Für mehr Fahrzeit am See.','',15,'RC Boot Akku','A']]},
+{id:'autorennbahn',n:'Elektrische Autorennbahn',c:'Spielzeug',k:'carrera rennbahn slotcar',price:100,items:[
+['E','Ersatz-Schleifer','Die Kontakte unter den Autos nutzen sich ab, dann ruckeln die Autos.','Schleifer passend zum Bahnsystem und Maßstab.',8,'Carrera Schleifer','V'],
+['E','Zusätzliche Autos','Mit mehr Autos wird es spannender.','Maßstab muss passen, z. B. 1:43 oder 1:32.',30,'Carrera Auto','Z'],
+['S','Ausbau-Set','Mehr Kurven und Strecke.','Nur Schienen vom gleichen System.',30,'Carrera Ausbauset','Z']]},
+{id:'lego-zug',n:'LEGO City Zug mit Fernbedienung',c:'Spielzeug',k:'lego eisenbahn zug',price:130,items:[
+['P','AAA-Batterien','Für den Motor-Hub und die Fernbedienung, beides ist leer im Karton.','Anzahl steht auf der Packung, oft 10 Stück zusammen.',10,'AAA Batterien 12er','B'],
+['E','Akku-Batterien mit Ladegerät','Der Zug frisst Batterien.','',25,'AAA Akku Ladegerät','B'],
+['S','Zusätzliche Schienen','Für eine längere Strecke.','',20,'LEGO City Schienen','Z']]},
+{id:'holzbahn-lok',n:'Batterie-Lok für die Holzeisenbahn',c:'Spielzeug',k:'brio holzeisenbahn lok',price:25,items:[
+['P','Batterie','Die Lok ist ohne Batterie nur zum Schieben.','Meist AA oder AAA, steht auf der Packung.',4,'AA Batterien','B']]},
+{id:'rennbahn-booster',n:'Spielzeug-Rennbahn mit Turbo-Booster',c:'Spielzeug',k:'hot wheels rennbahn booster',price:50,items:[
+['P','Batterien für den Booster','Ohne Strom schießt der Booster die Autos nicht an.','Oft große C- oder D-Batterien, steht auf der Packung.',8,'Batterien Baby C','B'],
+['S','Weitere Autos','Die Bahn macht mit mehr Autos mehr Spaß.','',10,'Hot Wheels Autos','Z']]},
+{id:'kinderkamera',n:'Digitalkamera für Kinder',c:'Spielzeug',k:'kidizoom kinderkamera',price:50,items:[
+['E','microSD-Karte','Der interne Speicher reicht oft nur für wenige Fotos.','Maximale Kartengröße in der Anleitung prüfen.',10,'microSD 32GB','M'],
+['S','USB-Netzteil','Zum Laden, wenn nur ein Kabel dabei ist.','',8,'USB Netzteil','S']]},
+{id:'leuchtschwert',n:'Leuchtschwert mit Sound',c:'Spielzeug',k:'lichtschwert spielzeug',price:25,items:[
+['P','Batterien','Ohne Batterien kein Licht und kein Sound.','Meist AA oder AAA.',5,'AAA Batterien','B']]},
+{id:'nerf-motor',n:'Motorisierter Schaumstoff-Blaster',c:'Spielzeug',k:'nerf blaster',price:40,items:[
+['P','Batterien','Motorisierte Blaster schießen ohne Batterien nicht.','Oft 4 Stück, Typ steht auf der Packung.',8,'AA Batterien','B'],
+['E','Ersatzpfeile','Die Pfeile verschwinden schnell unter Sofa und Hecke.','Pfeiltyp muss passen, z. B. Elite oder Mega.',10,'Nerf Elite Pfeile','V'],
+['E','Schutzbrille','Für Spiele auf kurze Entfernung.','',8,'Nerf Schutzbrille','X']]},
+{id:'hoverboard',n:'Hoverboard',c:'Spielzeug',k:'balance board',price:150,items:[
+['E','Helm','Stürze passieren besonders am Anfang.','',30,'Kinderhelm','X'],
+['E','Schoner-Set','Für Knie, Ellbogen und Handgelenke.','',20,'Protektoren Set Kinder','X']]},
+{id:'laufrad',n:'Laufrad',c:'Auto & Rad',k:'kinder laufrad',price:70,items:[
+['E','Kinderhelm','Auch beim Laufrad sinnvoll.','Kopfumfang messen, der Helm muss eng sitzen.',30,'Kinderhelm','X'],
+['S','Klingel','Liegt bei vielen Laufrädern nicht bei.','',5,'Kinder Fahrradklingel','Z']]},
+{id:'kinderfahrrad',n:'Kinderfahrrad 16 Zoll',c:'Auto & Rad',k:'fahrrad kinder',price:200,items:[
+['E','Kinderhelm','Dringend empfohlen.','',30,'Kinderhelm','X'],
+['E','Fahrradschloss','Für Schule und Spielplatz.','',15,'Kinder Fahrradschloss','X'],
+['S','Ersatzschlauch','Passend zur Reifengröße.','Größe steht auf dem Reifen.',6,'Fahrradschlauch 16 Zoll','V']]},
+{id:'inliner',n:'Inliner für Kinder',c:'Spielzeug',k:'inlineskates rollschuhe',price:60,items:[
+['P','Schoner-Set','Ohne Schoner gibt es schnell Schürfwunden.','Größe nach Alter und Gewicht.',20,'Protektoren Set Kinder','X'],
+['E','Helm','','',30,'Kinderhelm','X']]},
+{id:'skateboard',n:'Skateboard',c:'Spielzeug',k:'skaten board',price:60,items:[
+['E','Helm und Schoner','Für die ersten Versuche Pflicht im Kopf.','',45,'Skateboard Schutzausrüstung','X'],
+['S','Skate-Tool','Zum Nachziehen der Achsen.','',8,'Skate Tool','Z']]},
+{id:'trampolin',n:'Garten-Trampolin',c:'Outdoor',k:'trampolin garten',price:250,items:[
+['E','Leiter','Bei vielen Trampolinen nicht dabei, Kinder kommen sonst schwer hoch.','Höhe zum Trampolin passend wählen.',30,'Trampolin Leiter','Z'],
+['E','Bodenanker','Damit es bei Sturm nicht wegfliegt.','',20,'Trampolin Bodenanker','Z'],
+['S','Abdeckplane','Schützt das Sprungtuch im Winter.','Durchmesser muss passen.',25,'Trampolin Abdeckung','X']]},
+{id:'pool',n:'Aufstellpool',c:'Outdoor',k:'pool planschbecken garten',price:150,items:[
+['E','Bodenplane','Schützt den Poolboden vor Steinen.','',20,'Pool Bodenplane','X'],
+['E','Abdeckplane','Hält Laub und Insekten draußen.','Durchmesser muss passen.',20,'Pool Abdeckplane','X'],
+['S','Wasserpflege','Ohne Pflege kippt das Wasser schnell.','',20,'Pool Wasserpflege Set','V']]},
+{id:'sandkasten',n:'Sandkasten',c:'Outdoor',k:'sandkiste garten kinder',price:80,items:[
+['P','Spielsand','Der Sand ist nie dabei, und man braucht viel davon.','Geprüften Spielsand nehmen, keinen Bausand.',30,'Spielsand 25kg','V'],
+['E','Abdeckung','Hält Katzen und Laub draußen.','',20,'Sandkasten Abdeckung','X'],
+['S','Sandspielzeug','Eimer, Schaufel und Förmchen.','',10,'Sandspielzeug Set','Z']]},
+{id:'gartenschaukel',n:'Gartenschaukel',c:'Outdoor',k:'schaukel garten kinder',price:150,items:[
+['P','Bodenanker','Ohne Verankerung kann die Schaukel kippen.','Oft extra, Anleitung prüfen.',20,'Schaukel Bodenanker','Z'],
+['S','Fallschutzmatten','Für weicheren Boden unter der Schaukel.','',40,'Fallschutzmatten','X']]},
+{id:'experimentierkasten',n:'Experimentierkasten Elektronik',c:'Spielzeug',k:'kosmos experimente strom',price:50,items:[
+['P','Batterien','Ohne Strom funktioniert kein Versuch.','Oft 9-V-Block oder AA, steht auf dem Karton.',6,'9V Block Batterie','B']]},
+{id:'kindermikroskop',n:'Mikroskop für Kinder',c:'Spielzeug',k:'mikroskop forschen',price:50,items:[
+['P','Batterien für die Beleuchtung','Ohne Licht sieht man im Mikroskop kaum etwas.','Meist AA.',5,'AA Batterien','B'],
+['S','Fertige Präparate','Für spannende Dinge zum Anschauen.','',15,'Mikroskop Präparate Set','Z']]},
+{id:'interaktive-puppe',n:'Interaktive Puppe',c:'Spielzeug',k:'puppe baby sprechend',price:50,items:[
+['P','Batterien','Ohne Batterien spricht und bewegt sich die Puppe nicht.','Typ steht auf der Packung, oft AA oder AAA.',5,'AA Batterien','B'],
+['S','Puppenkleidung','Zum Wechseln.','Puppengröße in cm beachten.',15,'Puppenkleidung','Z']]},
+{id:'puppenhaus',n:'Puppenhaus mit Licht',c:'Spielzeug',k:'puppenhaus licht sound',price:80,items:[
+['P','Batterien','Für Licht und Klingel.','Meist AA oder AAA.',5,'AAA Batterien','B'],
+['S','Möbel-Set','Oft ist nur wenig Einrichtung dabei.','Maßstab muss zum Haus passen.',20,'Puppenhaus Möbel','Z']]},
+{id:'kaufladen',n:'Kaufladen mit Scannerkasse',c:'Spielzeug',k:'kaufladen kasse kinder',price:70,items:[
+['P','Batterien für die Kasse','Scanner und Piepton brauchen Strom.','Meist AA.',5,'AA Batterien','B'],
+['E','Spiellebensmittel','Ohne Waren ist der Laden leer.','',15,'Kaufladen Zubehör Lebensmittel','Z'],
+['S','Spielgeld','','',6,'Spielgeld','Z']]},
+{id:'kinderkueche',n:'Spielküche mit Licht und Sound',c:'Spielzeug',k:'kinderküche',price:80,items:[
+['P','Batterien','Für Herdlicht und Geräusche.','Meist AA oder AAA.',5,'AA Batterien','B'],
+['E','Töpfe und Geschirr','Oft nur wenig Zubehör dabei.','',15,'Kinderküche Zubehör','Z']]},
+{id:'interaktives-pluesch',n:'Interaktives Plüschtier',c:'Spielzeug',k:'plüschtier bewegt sich',price:50,items:[
+['P','Batterien','Ohne Batterien bewegt sich nichts.','Steht auf der Packung, oft 4 Stück.',6,'AA Batterien','B']]},
+{id:'lernroboter',n:'Programmierbarer Lernroboter',c:'Spielzeug',k:'coding roboter kinder programmieren',price:80,items:[
+['P','Tablet oder Handy mit App','Programmiert wird meist per App.','Vorher prüfen, ob die App auf eurem Gerät läuft.',0,'','R'],
+['E','Batterien oder Akku','Je nach Modell nicht dabei.','',6,'AA Batterien','B']]},
+{id:'kinder-keyboard',n:'Keyboard für Kinder',c:'Spielzeug',k:'keyboard klavier musik',price:70,items:[
+['E','Netzteil','Bei vielen Einsteiger-Keyboards nur Batteriebetrieb ab Werk.','Spannung und Stecker in der Anleitung prüfen.',15,'Keyboard Netzteil','S'],
+['E','Kopfhörer','Für ruhiges Üben.','',15,'Kinderkopfhörer','K'],
+['S','Notenständer und Ständer','Für bessere Haltung.','',30,'Keyboardständer','Z']]},
+{id:'elektronik-brettspiel',n:'Brettspiel mit Elektronik',c:'Spielzeug',k:'brettspiel elektronisch familie',price:35,items:[
+['P','Batterien','Ohne Strom startet das Spiel nicht.','Meist AA oder AAA.',5,'AAA Batterien','B']]},
+{id:'puzzle-1000',n:'Puzzle 1000 Teile',c:'Hobby',k:'puzzle erwachsene',price:15,items:[
+['E','Puzzlematte zum Aufrollen','Damit das halbe Puzzle nicht den Esstisch blockiert.','',15,'Puzzlematte','Z'],
+['S','Puzzlekleber','Zum Aufhängen des fertigen Bilds.','',8,'Puzzlekleber','V']]},
+{id:'grosses-lego',n:'Großes LEGO-Set für Erwachsene',c:'Hobby',k:'lego erwachsene sammler',price:200,items:[
+['E','LED-Beleuchtung','Viele Sets wirken mit Licht deutlich besser.','Nur Sets, die zu genau dieser Setnummer passen.',40,'LEGO LED Beleuchtung','Z'],
+['S','Vitrine','Gegen Staub.','Maße des Sets prüfen.',50,'LEGO Vitrine','X']]},
+{id:'modellbahn',n:'Modelleisenbahn Startset',c:'Hobby',k:'märklin piko h0 eisenbahn',price:200,items:[
+['E','Gleis-Ergänzung','Mit dem Kreis aus dem Startset wird es schnell langweilig.','Nur Gleise vom gleichen System und der gleichen Spur.',40,'H0 Gleis Ergänzung','Z'],
+['S','Grundplatte','Für eine feste Anlage.','',40,'Modellbahn Platte','Z']]},
+{id:'bobby-car',n:'Bobby-Car',c:'Spielzeug',k:'rutschauto kinder',price:60,items:[
+['E','Flüsterreifen','Viel leiser auf Fliesen und Parkett.','Nur Reifen für dein Modell.',20,'Bobby Car Flüsterreifen','Z'],
+['S','Schubstange','Für Ausflüge mit den Eltern.','',25,'Bobby Car Schubstange','Z']]},
+{id:'schlitten',n:'Holzschlitten',c:'Outdoor',k:'schlitten winter kinder',price:60,items:[
+['E','Zugseil','Liegt nicht immer bei.','',6,'Schlitten Zugseil','Z'],
+['E','Rückenlehne','Für kleine Kinder deutlich sicherer.','Lehne muss zur Schlittenlänge passen.',20,'Schlitten Rückenlehne','X']]},
+{id:'schlittschuhe',n:'Schlittschuhe für Kinder',c:'Outdoor',k:'eislaufen kinder',price:50,items:[
+['E','Helm','Auf dem Eis fällt man hart.','',30,'Kinderhelm','X'],
+['E','Kufenschoner','Schützen die Kufen beim Gehen.','',8,'Kufenschoner','X']]},
+{id:'kinderkopfhoerer',n:'Bluetooth-Kopfhörer für Kinder',c:'Spielzeug',k:'kopfhörer kinder',price:30,items:[
+['E','USB-Netzteil','Meist nur ein Ladekabel dabei.','',8,'USB Netzteil','S']]},
+{id:'globus-stift',n:'Interaktiver Globus mit Stift',c:'Spielzeug',k:'globus lernen kinder',price:60,items:[
+['P','Batterien für den Stift','Ohne Batterien spricht der Stift nicht.','Meist AAA.',4,'AAA Batterien','B'],
+['E','Netzteil für das Licht','Bei manchen Modellen extra.','',10,'Globus Netzteil','S']]},
+{id:'tiptoi',n:'Lernstift-Starterset mit Buch',c:'Spielzeug',k:'tiptoi lernstift ravensburger',price:50,items:[
+['P','AAA-Batterien','Der Stift braucht Batterien, die oft nicht dabei sind.','',4,'AAA Batterien','B'],
+['P','Computer zum Laden der Audiodateien','Für jedes Buch muss die passende Datei auf den Stift.','Geht mit Windows oder Mac über das Programm des Herstellers.',0,'','R'],
+['E','Weitere Bücher','Ein Buch ist schnell durch.','Auf das Logo des Stiftsystems achten.',15,'tiptoi Buch','Z']]},
+{id:'seifenblasen',n:'Seifenblasenmaschine',c:'Outdoor',k:'seifenblasen party',price:25,items:[
+['P','Batterien','Ohne Strom keine Seifenblasen.','Oft AA oder C, steht auf der Packung.',6,'AA Batterien','B'],
+['S','Seifenblasenflüssigkeit','Die Probe ist in Minuten leer.','',10,'Seifenblasenflüssigkeit 1 Liter','V']]},
+{id:'sternenprojektor',n:'Sternenprojektor Nachtlicht',c:'Spielzeug',k:'nachtlicht sternenhimmel',price:30,items:[
+['E','Batterien oder USB-Netzteil','Je nach Modell fehlt eins von beidem.','',8,'USB Netzteil','S']]},
+{id:'rc-bagger',n:'Ferngesteuerter Bagger',c:'Spielzeug',k:'rc bagger baustelle',price:50,items:[
+['P','Batterien für die Fernbedienung','Meist nicht dabei.','Typ steht auf der Packung.',6,'AA Batterien','B'],
+['E','Ersatzakku','Für längere Baustellen-Tage.','',15,'RC Bagger Akku','A']]},
+{id:'kinder-sofortbild',n:'Kinder-Sofortbildkamera',c:'Spielzeug',k:'sofortbildkamera kinder druck',price:40,items:[
+['E','Thermopapier-Rollen','Die Rollen im Karton sind schnell verbraucht.','Rollenbreite muss passen.',10,'Thermopapier Rollen Kinderkamera','V'],
+['S','microSD-Karte','Zum Speichern der Fotos.','',8,'microSD 32GB','M']]},
+{id:'kinder-smartwatch',n:'Kinder-Smartwatch mit Telefon',c:'Spielzeug',k:'kinderuhr gps telefon',price:100,items:[
+['P','Nano-SIM-Karte mit Tarif','Ohne SIM kann die Uhr weder telefonieren noch den Standort senden.','Tarif muss Telefonie und Daten können.',0,'','R'],
+['E','USB-Netzteil','Meist nur ein Ladekabel dabei.','',8,'USB Netzteil','S']]},
+{id:'kinderauto-12v',n:'Elektroauto für Kinder 12 V',c:'Spielzeug',k:'kinder elektroauto akku fahrzeug',price:250,items:[
+['E','Zweiter Akku','Der Akku hält oft nur eine Stunde.','Spannung (12 V) und Stecker müssen passen.',40,'12V Akku Kinderauto','A'],
+['S','Gummi-Reifen','Leiser und mehr Halt als die Plastikräder.','',40,'Kinderauto Gummireifen','Z']]},
+{id:'wasserpistole-elektrisch',n:'Elektrische Wasserpistole',c:'Outdoor',k:'wasserpistole sommer',price:30,items:[
+['E','USB-Netzteil','Meist nur ein Ladekabel dabei.','',8,'USB Netzteil','S'],
+['S','Ersatz-Wassertank','Für längere Wasserschlachten.','',10,'Wasserpistole Tank','Z']]},
+{id:'karaoke-mikro',n:'Bluetooth-Karaoke-Mikrofon',c:'Spielzeug',k:'karaoke mikrofon singen',price:30,items:[
+['E','USB-Netzteil','Nur ein Kabel liegt bei.','',8,'USB Netzteil','S']]},
+{id:'tischkicker',n:'Tischkicker',c:'Spielzeug',k:'kicker tischfußball',price:200,items:[
+['E','Ersatzbälle','Die Bälle verschwinden oder springen schlecht.','Balldurchmesser beachten, meist 35 mm.',8,'Kickerbälle','V'],
+['S','Griffe','Für besseren Halt.','',15,'Kicker Griffe','Z']]},
+{id:'tischtennisplatte',n:'Tischtennisplatte für draußen',c:'Outdoor',k:'tischtennis platte garten',price:400,items:[
+['P','Schläger und Bälle','Bei vielen Platten nicht dabei.','',25,'Tischtennis Schläger Set','Z'],
+['E','Abdeckhaube','Hält die Platte draußen sauber.','',30,'Tischtennisplatte Abdeckung','X']]},
+{id:'basketballkorb',n:'Basketballkorb freistehend',c:'Outdoor',k:'basketball korb garten',price:200,items:[
+['P','Sand oder Wasser für den Standfuß','Ohne gefüllten Fuß kippt der Korb um.','Sand ist schwerer und stabiler als Wasser.',15,'Quarzsand','Z'],
+['E','Basketball','Meist nicht dabei.','Größe 5 für Kinder, Größe 7 für Erwachsene.',20,'Basketball','Z']]},
+{id:'fussballtor',n:'Fußballtor für den Garten',c:'Outdoor',k:'fußballtor garten',price:60,items:[
+['E','Bodenanker','Damit das Tor nicht umkippt.','',10,'Fußballtor Bodenanker','Z'],
+['E','Fußball','Meist nicht dabei.','Größe 4 für Kinder.',15,'Fußball Größe 4','Z']]},
+{id:'dartscheibe-elektronisch',n:'Elektronische Dartscheibe',c:'Spielzeug',k:'dart e-dart',price:70,items:[
+['E','Batterien oder Netzteil','Bei manchen Modellen fehlt das eine oder andere.','',10,'Dartscheibe Netzteil','S'],
+['S','Ersatz-Softspitzen','Die Spitzen brechen oft ab.','Gewinde 2BA ist am häufigsten.',6,'Softdart Spitzen 2BA','V']]}
+];
+const T={P:['Pflicht','ohne geht es nicht','#d9291c'],E:['Empfohlen','macht vieles leichter','#cf9f5f'],S:['Später','kommt mit der Zeit','#9a8a74']};
+const $=s=>document.querySelector(s);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const eur=n=>n.toLocaleString('de-DE')+' €';
+let focusI=null,list=[],have={},gift=false,cat='Alle',trap='',tier='all',cur=null,pre={};
+try{list=JSON.parse(localStorage.getItem('nd-liste')||'[]');have=JSON.parse(localStorage.getItem('nd-have')||'{}')}catch(e){}
+const store=()=>{try{localStorage.setItem('nd-liste',JSON.stringify(list));localStorage.setItem('nd-have',JSON.stringify(have))}catch(e){};document.querySelectorAll('.lc').forEach(e=>e.textContent=list.filter(i=>!i.done).length)};
+const toast=t=>{const e=$('#toast');e.textContent=t;e.classList.remove('hidden');clearTimeout(toast.t);toast.t=setTimeout(()=>e.classList.add('hidden'),1800)};
+const hay=p=>(p.n+' '+p.k+' '+p.c+' '+p.items.map(i=>i[1]).join(' ')).toLowerCase();
+
+function box(n){const k=Math.min(n,3),xs=[[22,84],[66,84],[110,84]].slice(0,k);return `<svg viewBox="0 0 170 150" aria-hidden="true" style="overflow:visible;filter:drop-shadow(0 10px 12px #0005)"><rect x="6" y="14" width="158" height="128" rx="8" fill="#c48a49"/><rect x="14" y="22" width="142" height="112" rx="6" fill="#2a221b"/><rect x="22" y="30" width="80" height="46" rx="12" fill="#3b4859"/><rect x="40" y="36" width="44" height="34" rx="4" fill="#0f161e"/><rect x="110" y="30" width="38" height="46" rx="8" fill="#15100c"/><ellipse cx="129" cy="53" rx="11" ry="9" fill="none" stroke="#e9dcc6" stroke-width="3"/>${xs.map(([x,y])=>`<rect x="${x}" y="${y}" width="38" height="42" rx="6" fill="#15100c"/><rect x="${x+7}" y="${y+7}" width="24" height="28" rx="4" fill="none" stroke="#ff5a4a" stroke-width="2.4" stroke-dasharray="6 3" class="slot"/>`).join('')}<g transform="translate(146 14)"><circle r="22" fill="#d9291c" stroke="#fff" stroke-width="3"/><text y="5" text-anchor="middle" font-family="Archivo,sans-serif" font-weight="900" font-size="20" fill="#fff">${n}</text></g><rect x="104" y="128" width="60" height="18" rx="9" fill="#1d1813"/><text x="134" y="141" text-anchor="middle" font-family="Archivo,sans-serif" font-weight="800" font-size="11" fill="#fff">${n===1?'FEHLT':'FEHLEN'}</text></svg>`}
+function meter(p){return '<div class="meter">'+p.items.map(i=>`<i style="background:${T[i[0]][2]}"></i>`).join('')+'</div>'}
+function card(p){const m=p.items.filter(i=>i[0]==='P').length;return `<button class="pcard" type="button" data-p="${p.id}"><span class="top">${ic(CI[p.c],16)}${p.c}</span><b>${esc(p.n)}</b>${meter(p)}<span class="mlegend">${p.items.length} Teile nicht im Karton</span><span class="stamp ${m?'':'ok'}">${m?m+' Pflicht-Teil'+(m>1?'e':'')+' fehlt':'Läuft sofort'}</span></button>`}
+
+function renderStart(){
+$('#stP').textContent=P.length;
+$('#stI').textContent=P.reduce((a,p)=>a+p.items.length,0);
+$('#stM').textContent=P.reduce((a,p)=>a+p.items.filter(i=>i[0]==='P').length,0);
+$('#traps').innerHTML=TRAPS.map(t=>{const n=P.filter(p=>p.items.some(i=>i[6]===t[0])).length;return `<button class="trap" type="button" data-t="${t[0]}"><span class="ic">${ic(t[0])}</span><b>${t[1]}</b><small>${n} Produkte · ${t[2]}</small></button>`}).join('');
+const POP=['switch-2','insta360-x4','drohne','makita-ddf484z','instax-mini','ps5-ssd','e-scooter','rc-auto'];
+$('#popular').innerHTML=POP.map(id=>card(P.find(p=>p.id===id))).join('');
+$('#allbtn').textContent=`Alle ${P.length} Produkte ansehen`;
+}
+function renderAll(){
+$('#acount').textContent=`${P.length} Produkte in ${CATS.length-1} Bereichen. Filtere nach Bereich oder typischer Falle.`;
+$('#cats').innerHTML=CATS.map(c=>`<button class="chip" type="button" data-c="${c}" aria-pressed="${c===cat}">${c}</button>`).join('');
+$('#tchips').innerHTML=TRAPS.map(t=>`<button class="chip" type="button" data-t="${t[0]}" aria-pressed="${trap===t[0]}">${ic(t[0],16)}${t[1]}</button>`).join('');
+renderResults();
+}
+function renderResults(){
+const s=($('#aq').value||'').trim().toLowerCase(),w=s.split(/\s+/).filter(x=>x.length>1);
+const r=P.filter(p=>(cat==='Alle'||p.c===cat)&&(!trap||p.items.some(i=>i[6]===trap))&&(!w.length||w.some(x=>hay(p).includes(x))));
+const tn=trap?TRAPS.find(t=>t[0]===trap)[1]:'';
+$('#listtitle').textContent=s?`Treffer für „${s}“`:tn?`Falle: ${tn}`:(cat==='Alle'?'Alle Produkte':cat);
+$('#clear').classList.toggle('hidden',!(s||trap||cat!=='Alle'));
+$('#results').innerHTML=r.map(card).join('');
+$('#none').classList.toggle('hidden',r.length>0);
+}
+function renderSugg(){
+const s=$('#q').value.trim().toLowerCase(),el=$('#sugg');
+if(s.length<2){el.classList.add('hidden');return}
+const r=P.filter(p=>hay(p).includes(s)).slice(0,5);
+el.innerHTML=r.map(p=>`<button type="button" data-p="${p.id}">${ic(CI[p.c],18)}${esc(p.n)}<small>${p.items.length} fehlen</small></button>`).join('');
+el.classList.toggle('hidden',!r.length);
+}
+
+function renderProduct(p){
+cur=p;const H=have[p.id]||[];
+$('#pcat').textContent=p.c;$('#pname').textContent=p.n;
+const must=p.items.filter(i=>i[0]==='P');
+$('#pline').textContent=must.length?`Ohne ${must.length} Teil${must.length>1?'e':''} geht es nicht los. Hier ist alles, was dir fehlt.`:'Läuft sofort, aber ein paar Dinge brauchst du bald.';
+$('#pbox').innerHTML=box(p.items.length);
+$('#giftsw').setAttribute('aria-checked',gift);
+if(gift)tier='P';
+$('#sum').innerHTML=['P','E','S'].map(t=>{const n=p.items.filter(i=>i[0]===t).length;return `<button class="sbox" type="button" data-tier="${t}" aria-pressed="${tier===t}" style="border-top:6px solid ${T[t][2]}"><b>${n}</b><span>${T[t][0]}</span></button>`}).join('');
+const sumOf=t=>p.items.reduce((a,x,i)=>a+(x[0]===t&&!H.includes(i)?x[4]:0),0);
+const pm=sumOf('P'),pe=sumOf('E'),tot=p.price+pm+pe;
+$('#ptotal').textContent='ca. '+eur(p.price+pm);
+$('#pbar').innerHTML=[[p.price,'var(--ink)'],[pm,'#d9291c'],[pe,'#cf9f5f']].map(([v,c])=>v?`<i style="width:${v/tot*100}%;background:${c}"></i>`:'').join('');
+$('#plegend').innerHTML=`<span style="--c:var(--ink)">Gerät ${eur(p.price)}</span><span style="--c:#d9291c">Pflicht ${eur(pm)}</span><span style="--c:#cf9f5f">Empfohlen ${eur(pe)}</span>`;
+const gn=$('#giftnote');gn.classList.toggle('hidden',!gift);
+gn.textContent=must.length?`Damit es beim Auspacken sofort läuft, leg diese ${must.length} Teil${must.length>1?'e':''} mit unter den Baum.`:'Gute Wahl, das läuft direkt nach dem Auspacken.';
+const show=tier==='all'?['P','E','S']:[tier];
+$('#tiers').innerHTML=show.map(t=>{const its=p.items.map((x,i)=>[x,i]).filter(([x])=>x[0]===t);if(!its.length)return `<section class="tier"><h2><span class="dot" style="background:${T[t][2]}"></span>${T[t][0]}</h2><p class="empty">Hier fehlt nichts.</p></section>`;return `<section class="tier"><h2><span class="dot" style="background:${T[t][2]}"></span>${T[t][0]} <em>${T[t][1]}</em></h2>${its.map(([x,i])=>{const key=p.id+'-'+i,on=list.some(l=>l.key===key),h=H.includes(i),law=x[6]==='R'&&!x[5];return `<div class="item ${t==='P'?'must':''} ${h?'have':''}" id="it-${i}"><span class="ic">${ic(x[6])}</span><div><h3>${esc(x[1])}</h3><p>${esc(x[2])}</p>${x[3]?`<div class="fit"><b>Passt-Check:</b> ${esc(x[3])}</div>`:''}${law?'<div class="law"><b>Gibt es nicht im Shop.</b> Das musst du selbst erledigen.</div>':''}<div class="acts"><label class="have-t"><input type="checkbox" data-have="${i}" ${h?'checked':''}>Hab ich schon</label>${law?'':bestBtn(x[5],x[4])+`<button class="btn ghost ${on?'added':''}" type="button" data-add="${i}">${on?'Auf der Liste':'Auf meine Liste'}</button>`}${law&&x[4]?`<span class="price">ca. ${eur(x[4])}</span>`:''}</div>${law?'':cmpBox(x[5],x[4])}</div></div>`}).join('')}</section>`}).join('');
+const sim=P.filter(q=>q.id!==p.id&&(q.c===p.c||q.items.some(i=>p.items.some(j=>j[6]===i[6]&&i[6]!=='Z')))).slice(0,3);
+$('#similar').innerHTML=sim.map(card).join('');
+}
+
+function renderList(){
+$('#lempty').classList.toggle('hidden',list.length>0);
+const open=list.filter(l=>!l.done);
+$('#lsum').innerHTML=list.length?`<b>${open.length}</b><span>noch offen</span><b>ca. ${eur(open.reduce((a,l)=>a+(l.price||0),0))}</b><span>Richtwert</span>`:'';
+const groups=[...new Set(list.map(l=>l.prod))];
+$('#litems').innerHTML=groups.map(g=>`<div class="lgroup"><h2>${esc(g)}</h2>${list.map((l,i)=>[l,i]).filter(([l])=>l.prod===g).map(([l,i])=>`<div class="lrow ${l.done?'done':''}"><input type="checkbox" data-done="${i}" ${l.done?'checked':''} aria-label="Gekauft"><button class="lt" type="button" data-open="${esc(l.key)}">${esc(l.name)}<small>${l.price?'ca. '+eur(l.price)+' · ':''}Andere Shops ›</small></button>${LIVE_PRICES?(()=>{const o=offers(l.q,l.price||10)[0];return `<a class="lbest" href="${o.url}" ${LA}>Bestpreis<small>${o.n}</small></a>`})():`<a class="lbest" href="${shopLink(l.q)}" ${LA}>Ansehen<small>Amazon</small></a>`}<button class="x" type="button" data-del="${i}" aria-label="Entfernen">×</button></div>`).join('')}</div>`).join('');
+}
+
+function route(){
+const h=location.hash.slice(1)||'start';let v=h;
+if(h.startsWith('p-')){const p=P.find(x=>'p-'+x.id===h);if(p){tier=gift?'P':'all';renderProduct(p);v='produkt'}else v='start'}
+if(!['start','alle','produkt','liste','melden'].includes(v))v='start';
+if(v==='alle')renderAll();
+document.querySelectorAll('.view').forEach(e=>e.classList.toggle('hidden',e.id!=='view-'+v));
+document.querySelectorAll('nav.bar a').forEach(a=>{if(a.dataset.v===v||((v==='produkt'||v==='alle')&&a.dataset.v==='start'))a.setAttribute('aria-current','page');else a.removeAttribute('aria-current')});document.querySelectorAll('nav.dnav a').forEach(a=>{if(a.dataset.v===v||(v==='produkt'&&a.dataset.v==='alle'))a.setAttribute('aria-current','page');else a.removeAttribute('aria-current')});
+if(v==='liste')renderList();
+if(v==='melden'){$('#mok').classList.add('hidden');$('#mform').classList.remove('hidden');if(pre.prod){$('#mprod').value=pre.prod}if(pre.link){$('#mlink').value=pre.link;checkLink('mlink')}pre={}}
+$('#sugg').classList.add('hidden');
+window.scrollTo(0,0);
+if(v==='produkt'&&focusI!==null){const el=$('#it-'+focusI);focusI=null;if(el){const d=el.querySelector('.cmp');if(d)d.open=true;setTimeout(()=>{el.scrollIntoView({block:'center'});el.classList.add('flash');setTimeout(()=>el.classList.remove('flash'),1600)},60)}}
+}
+function dialog(title,html){$('#dtitle').textContent=title;$('#dbody').innerHTML=html;const d=$('#dlg');try{d.showModal()}catch(e){d.setAttribute('open','')}}
+const pickChips=ids=>`<div class="chips">${P.filter(p=>!ids||ids.includes(p.id)).slice(0,8).map(p=>`<button class="chip" type="button" data-pick="${p.id}">${esc(p.n)}</button>`).join('')}</div>`;
+function addItem(p,i){const key=p.id+'-'+i,x=p.items[i];if(list.some(l=>l.key===key))return false;list.push({key,name:x[1],prod:p.n,q:x[5],price:x[4],done:false});return true}
+
+renderStart();store();route();
+addEventListener('hashchange',route);
+$('#home').addEventListener('click',()=>{location.hash='start'});
+$('#back').addEventListener('click',()=>{if(history.length>1)history.back();else location.hash='start'});
+const goAll=q=>{$('#aq').value=q||'';cat='Alle';trap='';if(location.hash==='#alle')renderAll();else location.hash='alle'};
+$('#sform').addEventListener('submit',e=>{e.preventDefault();$('#sugg').classList.add('hidden');goAll($('#q').value)});
+$('#aform').addEventListener('submit',e=>{e.preventDefault();renderResults()});
+$('#aq').addEventListener('input',renderResults);
+$('#tform').addEventListener('submit',e=>{e.preventDefault();goAll($('#tq').value)});
+$('#q').addEventListener('input',renderSugg);
+$('#sugg').addEventListener('click',e=>{const b=e.target.closest('[data-p]');if(b)location.hash='p-'+b.dataset.p});
+$('#cats').addEventListener('click',e=>{const b=e.target.closest('[data-c]');if(!b)return;cat=b.dataset.c;renderAll()});
+$('#tchips').addEventListener('click',e=>{const b=e.target.closest('[data-t]');if(!b)return;trap=trap===b.dataset.t?'':b.dataset.t;renderAll()});
+$('#traps').addEventListener('click',e=>{const b=e.target.closest('[data-t]');if(!b)return;$('#aq').value='';cat='Alle';trap=b.dataset.t;location.hash='alle'});
+$('#clear').addEventListener('click',()=>{cat='Alle';trap='';$('#aq').value='';renderAll()});
+document.addEventListener('click',e=>{const b=e.target.closest('.pcard[data-p]');if(b)location.hash='p-'+b.dataset.p});
+$('#giftsw').addEventListener('click',()=>{gift=!gift;tier=gift?'P':'all';renderProduct(cur)});
+$('#sum').addEventListener('click',e=>{const b=e.target.closest('[data-tier]');if(!b)return;tier=tier===b.dataset.tier?'all':b.dataset.tier;renderProduct(cur)});
+$('#giftgo').addEventListener('click',()=>{gift=true;dialog('Was verschenkst du?','<p>Wähle ein Beispiel. Oder such oben nach deinem Produkt.</p>'+pickChips(['rc-auto','lego-technic','walkie-talkie','toniebox','switch-2','ps5-pro','kindle','smartwatch']))});
+$('#scan').addEventListener('click',()=>dialog('Barcode scannen','<p>Der Scanner kommt mit der App. Bis dahin such dein Produkt oder wähl ein Beispiel:</p>'+pickChips()));
+$('#paste').addEventListener('click',()=>dialog('Link einfügen','<p>Füge den Link zum Produkt ein.</p><input id="link" placeholder="https://www.amazon.de/..." aria-label="Link"><div class="dacts"><button class="btn red" type="button" id="linkgo">Prüfen</button></div><p style="font-size:13px;color:var(--mute)">Wir erkennen das Produkt anhand der Wörter im Link.</p>'));
+$('#dlg').addEventListener('click',e=>{
+const k=e.target.closest('[data-pick]');if(k){$('#dlg').close();location.hash='p-'+k.dataset.pick;return}
+if(e.target.id==='linkgo'){const v=($('#link').value||'').toLowerCase().replace(/[-_/+]/g,' ');const p=P.find(p=>(p.n+' '+p.k).toLowerCase().split(/[\s()]+/).some(w=>w.length>3&&v.includes(w)));$('#dlg').close();if(p)location.hash='p-'+p.id;else{pre={link:$('#link').value.trim()};dialog('Nicht gefunden','<p>Dieses Produkt kennen wir noch nicht. Melde es, dein Link ist schon eingetragen.</p><div class="dacts"><a class="btn red" href="#melden" id="golink">Jetzt melden</a></div>')}}
+if(e.target.id==='golink'){$('#dlg').close()}
+});
+$('#dclose').addEventListener('click',()=>$('#dlg').close());
+$('#tiers').addEventListener('click',e=>{const b=e.target.closest('[data-add]');if(!b)return;const i=+b.dataset.add,key=cur.id+'-'+i,j=list.findIndex(l=>l.key===key);if(j>=0){list.splice(j,1);toast('Von der Liste entfernt')}else{addItem(cur,i);toast('Auf deiner Liste')}store();renderProduct(cur)});
+$('#tiers').addEventListener('change',e=>{const c=e.target.closest('[data-have]');if(!c)return;const i=+c.dataset.have,H=have[cur.id]||(have[cur.id]=[]);if(c.checked){if(!H.includes(i))H.push(i)}else H.splice(H.indexOf(i),1);store();renderProduct(cur)});
+$('#repbtn').addEventListener('click',()=>{pre={prod:cur.n}});
+$('#addall').addEventListener('click',()=>{const H=have[cur.id]||[];let n=0;cur.items.forEach((x,i)=>{if(x[0]==='P'&&x[5]&&!H.includes(i)&&addItem(cur,i))n++});store();renderProduct(cur);toast(n?`${n} Teil${n>1?'e':''} auf deiner Liste`:'Schon alles auf der Liste')});
+$('#litems').addEventListener('click',e=>{const o=e.target.closest('[data-open]');if(o){const k=o.dataset.open,j=k.lastIndexOf('-');focusI=+k.slice(j+1);gift=false;location.hash='p-'+k.slice(0,j);return}const d=e.target.closest('[data-del]');if(d){list.splice(+d.dataset.del,1);store();renderList()}});
+$('#litems').addEventListener('change',e=>{const d=e.target.closest('[data-done]');if(d){list[+d.dataset.done].done=d.checked;store();renderList()}});
+const shopOf=u=>{try{const d=new URL(u).hostname.replace(/^www\./,'');return d}catch(e){return ''}};
+const checkLink=id=>{const v=$('#'+id).value.trim(),hint=$('#'+id+'hint');if(!v){hint.textContent='';return}const d=shopOf(v);hint.classList.toggle('bad',!d);hint.textContent=d?'Link erkannt: '+d:'Das sieht nicht nach einem Link aus. Er muss mit https:// beginnen.'};
+['mlink','mpart'].forEach(id=>$('#'+id).addEventListener('input',()=>checkLink(id)));
+document.querySelectorAll('[data-paste]').forEach(b=>b.addEventListener('click',async()=>{const id=b.dataset.paste;try{const t=await navigator.clipboard.readText();if(t){$('#'+id).value=t.trim();checkLink(id)}else throw 0}catch(e){$('#'+id).focus();toast('Lang drücken und „Einfügen“ wählen')}}));
+$('#mform').addEventListener('submit',e=>{e.preventDefault();
+for(const id of ['mlink','mpart']){const v=$('#'+id).value.trim();if(v&&!shopOf(v)){checkLink(id);$('#'+id).focus();return}}
+const rows=[['Produkt',$('#mprod').value],['Link',$('#mlink').value],['Fehlt',$('#mitem').value],['Link zum Teil',$('#mpart').value],['Wichtig',$('#mtier').value]].filter(x=>x[1].trim());
+$('#msum').innerHTML=rows.map(x=>`<li><b>${x[0]}:</b> ${esc(x[1])}</li>`).join('');
+location.href='mailto:nounnounstudio@gmail.com?subject='+encodeURIComponent('Nicht dabei: '+$('#mprod').value)+'&body='+encodeURIComponent(rows.map(x=>x[0]+': '+x[1]).join('\n')+'\n\nHinweis: '+$('#mnote').value);
+$('#mform').classList.add('hidden');$('#mok').classList.remove('hidden');$('#mform').reset();['mlinkhint','mparthint'].forEach(i=>$('#'+i).textContent='')});
+$('#magain').addEventListener('click',()=>{$('#mok').classList.add('hidden');$('#mform').classList.remove('hidden')});
+}
+</script>
+</body>
+</html>
